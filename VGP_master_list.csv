@@ -1,0 +1,609 @@
+﻿,,,,,,,
+count ▾,common name and,scientific name,NCBI assembly,BioSample,BioProject,"assembly date,",class
+,view in UCSC browser[IGV browser],and data download,,,,source link,VGP link
+1,Abyssinian ground-hornbill (primary hap 2019)[IGV],Bucorvus abyssinicus,GCA_009769605.1_bBucAby1.pri,SAMN12614799,PRJNA561887,12/23/2019,birds
+2,Acadian redfish (fSebFas1 primary hap 2024)[IGV],Sebastes fasciatus,GCA_043250625.1_fSebFas1.pri,SAMN43039489,PRJNA1144512,10/17/2024,fish
+3,adder (hap1 2024)[IGV],Vipera berus,GCA_964194415.1_rVipBer3.hap1.1,SAMEA114293681,PRJEB76966,6/28/2024,reptiles
+4,Aeolian wall lizard (La Canna islet primary hap 2022 refseq)[IGV],Podarcis raffonei,GCF_027172205.1_rPodRaf1.pri,SAMN28455423,PRJNA839511,12/27/2022,reptiles
+5,African grass rat (v3 paternal hap 2024)[IGV],Arvicanthis niloticus,GCA_011762505.3_mArvNil1.pat.X,SAMN12611849,PRJNA608735,1/29/2025,mammals
+6,African hunting dog (LycPic1hap2 2024)[IGV],Lycaon pictus,GCA_040955705.1_LycPic1.final.hap2,SAMN36939365,PRJNA1099604,8/1/2024,mammals
+7,African ostrich (bStrCam1hap1 2024)[IGV],Struthio camelus,GCF_040807025.1_bStrCam1.hap1,SAMN42123890,PRJNA1129091,7/22/2024,birds
+8,African savanna elephant (hap2 2023 refseq)[IGV],Loxodonta africana,GCF_030014295.1_mLoxAfr1.hap2,SAMN32756554,PRJNA924322,5/16/2023,mammals
+9,Alvarez's mastiff bat (A012 2023)[IGV],Molossus alvarezi,GCA_031001765.1_BBF_mMolAlv_v1,SAMN31836526,PRJNA944206,8/30/2023,mammals
+10,Alvarez's mastiff bat (hap1 2024)[IGV],Molossus alvarezi,GCA_037157525.1_mMolAlv2.hap1,SAMN40002245,PRJNA1080661,3/15/2024,mammals
+11,Amazon manatee (hap2 2025)[IGV],Trichechus inunguis,GCA_046562895.1_mTriInu1_haplotype_2,SAMN44524440,PRJNA1180610,1/8/2025,mammals
+12,American alligator (2023 refseq)[IGV],Alligator mississippiensis,GCF_030867095.1_rAllMis1,SAMN37045233,PRJNA1006701,8/24/2023,reptiles
+13,American beaver (hap1 2025)[IGV],Castor canadensis,GCA_047511655.1_mCasCan1.hap1,SAMN45812786,PRJNA1197684,2/10/2025,mammals
+14,American flamingo (primary hap 2019)[IGV],Phoenicopterus ruber ruber,GCA_009819775.1_bPhoRub2.pri,SAMN12614931,PRJNA561888,12/31/2019,birds
+15,American mink (hap1 2024)[IGV],Neogale vison,GCA_964106545.1_mNeoVis2.hap1.1,SAMEA112468126,PRJEB76007,6/6/2024,mammals
+16,American pika (hap1 2023)[IGV],Ochotona princeps,GCF_030435755.1_mOchPri1.hap1,SAMN35822658,PRJNA986273,7/13/2023,mammals
+17,American shad (primary hap 2021)[IGV],Alosa sapidissima,GCF_018492685.1_fAloSap1.pri,SAMN18857608,PRJNA728145,5/25/2021,fish
+18,amphioxus (hap2 2024 genbank)[IGV],Branchiostoma lanceolatum,GCA_035083965.1_klBraLanc5.hap2,SAMN38372375,PRJNA1044120,1/5/2024,invertebrate
+19,Andian cavefish (hap1 2023 refseq)[IGV],Trichomycterus rosablanca,GCF_030014385.1_fTriRos1.hap1,SAMN32755940,PRJNA924296,5/16/2023,fish
+20,Angolan free-tailed bat (Cote d'Ivoire 20210831_DDa 2024)[IGV],Mops condylurus,GCA_043748645.1_ASM4374864v1,SAMN33550911,PRJNA940057,10/24/2024,mammals
+21,Anna's hummingbird (BGI_N300 2019 refseq)[IGV],Calypte anna,GCF_003957555.1_bCalAnn1_v1.p,SAMN02265252,PRJNA489139,5/16/2019,birds
+22,Antarctic jonasfish (primary hap 2024)[IGV],Notolepis coatsorum,GCA_963971535.1_fNotCoa1.1,SAMEA8748806,PRJEB73539,3/7/2024,fish
+23,Antarctic lanternfish (primary hap 2023)[IGV],Electrona antarctica,GCA_951216825.1_fEleAnt2.1,SAMEA8748807,PRJEB61834,5/11/2023,fish
+24,Arabian camel (paternal hap 2024 refseq)[IGV],Camelus dromedarius,GCF_036321535.1_mCamDro1.pat,SAMN39296380,PRJNA1064426,1/31/2024,mammals
+25,Arctic char (CBP00131 primary hap 2024)[IGV],Salvelinus alpinus oquassa,GCA_036784965.1_fSalAlp2_p1.0,SAMN36900063,PRJNA1016485,2/23/2024,fish
+26,Arctic ground squirrel (hap1 2024)[IGV],Urocitellus parryii,GCA_045843805.1_mUroPar1.hap1,SAMN44461866,PRJNA1178113,12/13/2024,mammals
+27,Aristotle's catfish (primary hap 2022)[IGV],Silurus aristotelis,GCA_946808225.1_fSilAri3.1,SAMEA12595289,PRJEB55686,9/15/2022,fish
+28,Asian bonytongue (2019)[IGV],Scleropages formosus,GCF_900964775.1_fSclFor1.1,SAMEA4872123,PRJEB31995,4/11/2019,fish
+29,Asiatic elephant (mEleMax1 primary hap 2022)[IGV],Elephas maximus indicus,GCF_024166365.1_mEleMax1_primary_haplotype,SAMN29174328,PRJNA850184,7/6/2022,mammals
+30,Asiatic tapir (hap2 2023)[IGV],Tapirus indicus,GCA_031878705.1_mTapInd1.hap2,SAMN37096863,PRJNA1010472,9/25/2023,mammals
+31,Atlantic bluefin tuna (primary hap 2024 refseq)[IGV],Thunnus thynnus,GCF_963924715.1_fThuThy2.1,SAMEA111406335,PRJEB72088,1/29/2024,fish
+32,Atlantic cod (2019)[IGV],Gadus morhua,GCF_902167405.1_gadMor3.0,SAMEA5574046,PRJEB33455,7/16/2019,fish
+33,Atlantic hagfish (primary hap 2024)[IGV],Myxine glutinosa,GCA_964187855.1_kmMyxGlut1.1,SAMEA12790223,PRJEB76628,6/18/2024,otherChordates
+34,Atlantic halibut (2019 refseq)[IGV],Hippoglossus hippoglossus,GCF_009819705.1_fHipHip1.pri,SAMN12629501,PRJNA562001,12/31/2019,fish
+35,Atlantic horse mackerel (primary hap 2021)[IGV],Trachurus trachurus,GCA_905171665.2_fTraTra1.2,SAMEA7524396,PRJEB42172,11/26/2021,fish
+36,Atlantic mackerel (primary hap 2023 refseq)[IGV],Scomber scombrus,GCF_963691925.1_fScoSco1.1,SAMEA110450232,PRJEB70589,12/7/2023,fish
+37,Atlantic ridley (rLepKem1 hap1 2025)[IGV],Lepidochelys kempii,GCA_965140285.1_rLepKem1.hap1,SAMN46282779,PRJNA1211703,3/26/2025,reptiles
+38,Atlantic silverside (fMenMen1 hap1 2025)[IGV],Menidia menidia,GCA_048628825.1_ASM4862882v1,SAMN46987722,PRJNA1228957,3/19/2025,fish
+39,Atlantic stingray (hap1 2023 refseq)[IGV],Hypanus sabinus,GCF_030144855.1_sHypSab1.hap1,SAMN32745077,PRJNA924072,6/5/2023,sharks
+40,Atlantic white-sided dolphin (mLagAcu1.hap1.1 2024)[IGV],Leucopleurus acutus,GCA_964270905.1_mLagAcu1.hap1.1,SAMEA114493133,PRJEB80626,9/29/2024,mammals
+41,Australian echidna (mTacAcu1 primary hap 2020)[IGV],Tachyglossus aculeatus,GCF_015852505.1_mTacAcu1.pri,SAMN12634963,PRJNA607237,12/9/2020,mammals
+42,Australian ruff (RE-2024a hap2 2024)[IGV],Arripis georgiana,GCA_042242135.1_fArrGeo1.hap2,SAMN40589644,PRJNA1090825,9/25/2024,fish
+43,axolotl (Mex_15411 2024)[IGV],Ambystoma mexicanum,GCF_040938575.1_UKY_AmexF1_1,SAMN43142723,PRJNA1104202,7/30/2024,amphibians
+44,ballan wrasse (primary hap 2024 refseq)[IGV],Labrus bergylta,GCF_963930695.1_fLabBer1.1,SAMEA111562158,PRJEB72177,1/31/2024,fish
+45,band-tailed pigeon (hap1 2025)[IGV],Patagioenas fasciata,GCF_037038585.1_bPatFas1.hap1,SAMN40018840,PRJNA1078807,2/7/2025,birds
+46,band-tailed pigeon (v1 hap2 2024 refseq)[IGV],Patagioenas fasciata,GCF_036971685.1_bPatFas1.hap2,SAMN40018840,PRJNA1078808,3/6/2024,birds
+47,banded archerfish (primary hap 2021 refseq)[IGV],Toxotes jaculatrix,GCF_017976425.1_fToxJac2.pri,SAMN18445299,PRJNA717046,4/15/2021,fish
+48,banded killifish (hap1 2024)[IGV],Fundulus diaphanus,GCA_037039145.1_fFunDia1.hap1,SAMN39736529,PRJNA1072162,3/6/2024,fish
+49,barbel (primary hap 2022)[IGV],Barbus barbus,GCA_936440315.1_fBarBab1.1,SAMEA13335783,PRJEB52077,5/3/2022,fish
+50,barn swallow (v3 primary hap 2021 refseq)[IGV],Hirundo rustica,GCF_015227805.2_bHirRus1.pri.v3,SAMN14675488,PRJNA636192,11/30/2021,birds
+51,basking shark (sCetMax3.hap1.1 2024)[IGV],Cetorhinus maximus,GCA_964194155.1_sCetMax3.hap1.1,SAMEA113902670,PRJEB76905,6/28/2024,sharks
+52,beardfish (hap1 2025)[IGV],Polymixia lowei,GCA_047511565.1_fPolLow2.hap1,SAMN45134564,PRJNA1193235,2/10/2025,fish
+53,Bellinger river turtle (v2 BRST_UC0152H_USYD 2025)[IGV],Myuchelys georgesi,GCA_040894355.2_rMyuGeo1.pri,SAMN36918804,PRJNA1003540,2/6/2025,reptiles
+54,Bermuda beardfish (OG660 hap1 2025)[IGV],Polymixia cf. hollisterae,GCA_048537225.1_ASM4853722v1,SAMN42899157,PRJNA1141496,3/10/2025,fish
+55,big brown bat (TK198812 2023)[IGV],Eptesicus fuscus,GCF_027574615.1_DD_ASM_mEF_20220401,SAMN30608903,PRJNA868286,1/9/2023,mammals
+56,bighorn sheep (v2 Bighorn MfBH-ARS-UI-01 2024)[IGV],Ovis canadensis,GCF_042477335.2_ARS-UI_OviCan_v2,n/a,PRJNA967002,10/18/2024,mammals
+57,bight redfish (hap1 2025)[IGV],Centroberyx gerrardi,GCA_048128805.1_fCenGer3.hap1.cur.20231027,SAMN41769328,PRJNA1121331,2/28/2025,fish
+58,bilby (mMagLag1 2024)[IGV],Macrotis lagotis,GCA_037893015.1_bilby.v1.9.chrom.fasta,SAMN39300766,PRJNA1049866,4/4/2024,mammals
+59,bird A.albertisi (hap1 2024)[IGV],Aegotheles albertisi,GCA_039906565.1_bAegAlb1.hap1,SAMN41085506,PRJNA1104699,5/31/2024,birds
+60,bird E.chinensis (hap2 2024)[IGV],Excalfactoria chinensis,GCA_039878825.1_bCotChi1.hap2,SAMN41253798,PRJNA1108770,5/31/2024,birds
+61,black and rufous elephant shrew (mRhyPet1hap1 2024)[IGV],Rhynchocyon petersi,GCA_043290085.1_mRhyPet1.hap1,SAMN43274963,PRJNA1150232,10/17/2024,mammals
+62,black goby (primary hap 2023)[IGV],Gobius niger,GCA_951799975.1_fGobNig1.1,SAMEA13854149,PRJEB62588,5/27/2023,fish
+63,black porgy (SG-2024 2024)[IGV],Acanthopagrus schlegelii,GCA_041753875.1_ASM4175387v1,SAMN43087228,PRJNA1146169,9/5/2024,fish
+64,black rhinoceros (primary hap 2021 refseq)[IGV],Diceros bicornis minor,GCF_020826845.1_mDicBic1.mat.cur,SAMN22047685,PRJNA773944,11/10/2021,mammals
+65,black-capped chickadee (hap1 2023)[IGV],Poecile atricapillus,GCF_030490865.1_bPoeAtr1.hap1,SAMN35074507,PRJNA972429,7/18/2023,birds
+66,black-headed gull (primary hap 2024 refseq)[IGV],Chroicocephalus ridibundus,GCF_963924245.1_bChrRid1.1,SAMEA112468038,PRJEB71951,1/20/2024,birds
+67,black-legged kittiwake (bRisTri1 2023 refseq)[IGV],Rissa tridactyla,GCF_028500815.1_bRisTri1.patW.cur.20221130,SAMN32104255,PRJNA909853,2/9/2023,birds
+68,blackbelly eelpout (fLycPai1 haplotype 2 2023)[IGV],Lycodopsis pacificus,GCA_028022725.1_fLycPai1.hap2,SAMN32629383,PRJNA921714,1/31/2023,fish
+69,blackcap (primary hap 2019 refseq)[IGV],Sylvia atricapilla,GCF_009819655.1_bSylAtr1.pri,SAMN12369542,PRJNA558064,12/31/2019,birds
+70,blackspot tuskfish (SL-2024 2025)[IGV],Choerodon schoenleinii,GCA_047301625.1_ASM4730162v1,SAMN46014618,PRJNA1204159,1/30/2025,fish
+71,blacktail shiner (hap2 2024)[IGV],Cyprinella venusta,GCA_038024135.1_fCypVen1.hap2,SAMN40647018,PRJNA1093102,4/8/2024,fish
+72,Blainville's beaked whale (primary hap 2022 refseq)[IGV],Mesoplodon densirostris,GCF_025265405.1_mMesDen1_primary_haplotype,SAMN29828597,PRJNA873668,9/19/2022,mammals
+73,blonde ray (primary hap 2023)[IGV],Raja brachyura,GCA_963514005.1_sRajBra1.1,SAMEA110450105,PRJEB66374,9/28/2023,sharks
+74,blue jay (hap1 2024)[IGV],Cyanocitta cristata,GCA_046129655.1_bCyaCrs1.hap1,SAMN44574712,PRJNA1181931,12/17/2024,birds
+75,blue whale (JJ_BM4_2016_0621 v3 primary hap 2020)[IGV],Balaenoptera musculus,GCF_009873245.2_mBalMus1.pri.v3,SAMN12287136,PRJNA554522,10/2/2020,mammals
+76,blue whiting (primary hap 2024)[IGV],Micromesistius poutassou,GCA_964030765.1_fMicPou1.1,SAMEA111457552,PRJEB75077,4/20/2024,fish
+77,blue-and-yellow macaw (hap1 2023)[IGV],Ara ararauna,GCA_028858755.1_bAraAra1.hap1,SAMN33059336,PRJNA931362,2/24/2023,birds
+78,blunt-snouted clingfish (v2 2020 genbank)[IGV],Gouania willdenowi,GCA_900634775.2_fGouWil2.2,SAMEA104026382,PRJEB30359,7/31/2020,fish
+79,Boeseman's rainbowfish (primary hap 2021)[IGV],Melanotaenia boesemani,GCF_017639745.1_fMelBoe1.pri,SAMN12623618,PRJNA561965,3/30/2021,fish
+80,Bolin's lanternfish (primary hap 2024)[IGV],Protomyctophum bolini,GCA_963924005.1_fProBol1.1,SAMEA12815434,PRJEB71901,1/19/2024,fish
+81,Bolivian squirrel monkey (mSaiBol1 primary hap 2025)[IGV],Saimiri boliviensis,GCA_048565385.1_mSaiBol1.pri,SAMN46760316,PRJNA1221990,3/12/2025,mammals
+82,bonti-bonti (primary hap 2022)[IGV],Telmatherina bonti,GCA_933228915.1_fTelBon1.1,SAMEA8592627,PRJEB51590,3/23/2022,fish
+83,bony fish R.nasutus (DBWJ_T2T 2025)[IGV],Rhinogobio nasutus,GCA_048301585.1_ASM4830158v1,SAMN45903276,PRJNA1197364,3/3/2025,fish
+84,Bornean orangutan (v2 AG05252 primary hap 2024 refseq)[IGV],Pongo pygmaeus,GCF_028885625.2_NHGRI_mPonPyg2-v2.0_pri,SAMN10521809,PRJNA916742,1/8/2024,primates
+85,Botta's pocket gopher (hap1 2023)[IGV],Thomomys bottae,GCA_031878675.1_mThoBot2.hap1,SAMN37300244,PRJNA1013538,9/25/2023,mammals
+86,boutu (hap1 2024)[IGV],Inia geoffrensis,GCA_036417435.1_mIniGeo1.hap1,SAMN32797734,PRJNA925497,2/6/2024,mammals
+87,bowfin (hap1 2024 refseq)[IGV],Amia calva,GCF_036373705.1_fAmiCal2.hap1,SAMN39643085,PRJNA1070663,2/6/2024,fish
+88,Brauer's lanternfish (primary hap 2023)[IGV],Gymnoscopelus braueri,GCA_963280865.1_fGymBra2.1,SAMEA12815494,PRJEB65068,8/20/2023,fish
+89,Brazilian free-tailed bat (primary hap 2023)[IGV],Tadarida brasiliensis,GCA_030848825.1_DD_mTadBra1_pri,SAMN35075070,PRJNA972445,8/22/2023,mammals
+90,Brazilian merganser (hap1 2024)[IGV],Mergus octosetaceus,GCA_036873955.1_bMerOct1.hap1,SAMN39710078,PRJNA1072166,2/26/2024,birds
+91,broad-nosed pipefish (SK-2024d hap1 2025)[IGV],Syngnathus typhle,GCA_048301445.1_SynTyp1_v1.hap1,SAMN36735486,PRJNA1148218,3/3/2025,fish
+92,Brown anole (maternal hap 2024 refseq)[IGV],Anolis sagrei,GCF_037176765.1_rAnoSag1.mat,SAMN40144551,PRJNA1080665,3/15/2024,reptiles
+93,brown argus butterfly (refseq 2021)[IGV],Aricia agestis,GCF_905147365.1_ilAriAges1.1,SAMEA7523300,PRJEB41901,1/28/2021,insects
+94,brown big-eared bat (primary hap 2023)[IGV],Plecotus auritus,GCA_963455305.1_mPleAur1.1,SAMEA110056142,PRJEB65991,9/20/2023,mammals
+95,budgerigar (maternal Z 2020 refseq)[IGV],Melopsittacus undulatus,GCF_012275295.1_bMelUnd1.mat.Z,SAMN12623090,PRJNA612327,4/13/2020,birds
+96,butterfish (primary hap 2021)[IGV],Scatophagus argus,GCF_020382885.2_fScaArg1.pri,SAMN12623616,PRJNA749579,10/13/2021,fish
+97,butterfly blenny (primary hap 2023)[IGV],Blennius ocellaris,GCA_963422515.1_fBleOce1.1,SAMEA112788961,PRJEB65837,9/13/2023,fish
+98,California sea lion (v2 primary hap 2020)[IGV],Zalophus californianus,GCF_009762305.2_mZalCal1.pri.v2,SAMN12368149,PRJNA559673,7/14/2020,mammals
+99,Canada goose (primary hap 2025)[IGV],Branta canadensis,GCA_965231335.1_bBraCan1.1,SAMEA113398965,PRJEB87680,3/29/2025,birds
+100,Canada lynx (LIC74 v2 primary hap 2020)[IGV],Lynx canadensis,GCF_007474595.2_mLynCan4.pri.v2,SAMN09948483,PRJNA489107,7/14/2020,mammals
+101,Caribbean electric ray (hap1 2024 refseq)[IGV],Narcine bancroftii,GCF_036971445.1_sNarBan1.hap1,SAMN39325148,PRJNA1063320,3/6/2024,sharks
+102,Caribbean electric ray (hap2 2024)[IGV],Narcine bancroftii,GCA_036971175.1_sNarBan1.hap2,SAMN39325148,PRJNA1063321,3/6/2024,sharks
+103,carmine bee-eater (primary hap 2019)[IGV],Merops nubicus,GCA_009819595.1_bMerNub1.pri,SAMN12621035,PRJNA561894,12/31/2019,birds
+104,chaffinch (primary hap 2023)[IGV],Fringilla coelebs,GCA_963513975.1_bFriCoe1.1,SAMEA9359753,PRJEB66368,9/28/2023,birds
+105,channel bull blenny (2019 refseq)[IGV],Cottoperca gobio,GCF_900634415.1_fCotGob3.1,SAMEA104242975,PRJEB30248,2/6/2019,fish
+106,chevron butterflyfish (hap1 2024 refseq)[IGV],Chaetodon trifascialis,GCF_039877785.1_fChaTrf1.hap1,SAMN41253346,PRJNA1108764,5/29/2024,fish
+107,chimpanzee (v2 AG18354 primary hap 2024 refseq)[IGV],Pan troglodytes,GCF_028858775.2_NHGRI_mPanTro3-v2.0_pri,SAMN30216104,PRJNA916736,1/8/2024,primates
+108,chinamanfish (OG11 2025)[IGV],Symphorus nematophorus,GCA_048128725.1_fSymNem1.1_haplotype_1,SAMN41179601,PRJNA1101481,2/28/2025,fish
+109,Chinese crocodile lizard (Guangxi GXDGS128 2021)[IGV],Shinisaurus crocodilurus,GCA_021292165.1_IOZ_Scro_1.0,SAMN19072228,PRJNA726336,12/28/2021,reptiles
+110,Chinese pangolin (hap1 2023)[IGV],Manis pentadactyla,GCF_030020395.1_mManPen7.hap1,SAMN32757332,PRJNA924339,5/23/2023,mammals
+111,chub mackerel (primary hap 2022 refseq)[IGV],Scomber japonicus,GCF_027409825.1_fScoJap1.pri,SAMN32224830,PRJNA912108,12/28/2022,fish
+112,climbing perch (v1.3 2021)[IGV],Anabas testudineus,GCA_900324465.3_fAnaTes1.3,SAMEA104026376,PRJEB25768,4/24/2021,fish
+113,clouded leopard (mNeoNeb1 primary hap 2023 refseq)[IGV],Neofelis nebulosa,GCF_028018385.1_mNeoNeb1.pri,SAMN31801981,PRJNA915742,1/31/2023,mammals
+114,coelacanth (fLatCha1 primary hap 2024)[IGV],Latimeria chalumnae,GCF_037176945.1_fLatCha1.pri,SAMN39710040,PRJNA1072167,3/18/2024,fish
+115,Columbretes wall lizard (hap1.1 2025)[IGV],Podarcis liolepis,GCA_965112155.1_rPodLio1.hap1.1,SAMEA114217798,PRJEB84044,1/23/2025,reptiles
+116,common blue-tongued skink (hap2 2024)[IGV],Tiliqua scincoides,GCA_035046505.1_rTilSci1.hap2,SAMN37319749,PRJNA1014188,1/4/2024,reptiles
+117,common bottlenose dolphin (maternal Y refseq 2020)[IGV],Tursiops truncatus,GCF_011762595.1_mTurTru1.mat.Y,SAMN12326775,PRJNA608726,3/27/2020,mammals
+118,common bream (primary hap 2024)[IGV],Abramis brama,GCA_963993115.1_fAbrBra2.1,SAMEA11296536,PRJEB73975,3/16/2024,fish
+119,common brushtail (refseq 2020)[IGV],Trichosurus vulpecula,GCF_011100635.1_mTriVul1.pri,SAMN12629507,PRJNA562014,3/10/2020,mammals
+120,common buzzard (bButBut1.hap1.1 2024)[IGV],Buteo buteo,GCA_964188355.1_bButBut1.hap1.1,SAMEA114594453,PRJEB76733,6/21/2024,birds
+121,common cuckoo (bCucCan1 primary hap 2021 refseq)[IGV],Cuculus canorus,GCF_017976375.1_bCucCan1.pri,SAMN12629508,PRJNA562015,4/15/2021,birds
+122,common dab (primary hap 2023)[IGV],Limanda limanda,GCF_963576545.1_fLimLim1.1,SAMEA112765706,PRJEB68099,11/3/2023,fish
+123,common dace (hap1.1 2025)[IGV],Leuciscus leuciscus,GCA_965113295.1_fLeuLeu2.hap1.1,SAMEA11296544,PRJEB85072,1/24/2025,fish
+124,common goldeneye (primary hap 2024)[IGV],Bucephala clangula,GCA_964059595.1_bBucCla1.1,SAMEA112468123,PRJEB76092,6/6/2024,birds
+125,common lizard Z.vivipara (primary hap 2023)[IGV],Zootoca vivipara,GCF_963506605.1_rZooViv1.1,SAMEA111528662,PRJEB66180,9/20/2023,reptiles
+126,common moorhen (bGalChl1.hap1.1 2024)[IGV],Gallinula chloropus,GCA_964237585.1_bGalChl1.hap1.1,SAMEA113398958,PRJEB79218,8/31/2024,birds
+127,common myna (bArcTri1 primary hap 2023)[IGV],Acridotheres tristis,GCA_027559615.1_bAcrTri1.pri,SAMN28454388,PRJNA839507,1/9/2023,birds
+128,common newt (primary hap 2024)[IGV],Lissotriton vulgaris,GCA_964263255.1_aLisVul1.1,SAMEA110240861,PRJEB79654,10/17/2024,amphibians
+129,common pipistrelle (2020)[IGV],Pipistrellus pipistrellus,GCA_903992545.1_mPipPip1.1,SAMEA994724,PRJEB39564,8/6/2020,mammals
+130,common pochard (bAytFer1.hap1.1 2024)[IGV],Aythya ferina,GCA_964211825.1_bAytFer1.hap1.1,SAMEA112468034,PRJEB78494,7/31/2024,birds
+131,common seabream (hap1.1 2025)[IGV],Pagrus pagrus,GCA_965226575.1_fPagPag1.hap1.1,SAMEA110450108,PRJEB87564,3/28/2025,fish
+132,common sole (primary hap 2023 refseq)[IGV],Solea solea,GCF_958295425.1_fSolSol10.1,SAMEA10984647,PRJEB63669,7/6/2023,fish
+133,common spadefoot toad (primary hap 2024 refseq)[IGV],Pelobates fuscus,GCF_036172605.1_aPelFus1.pri,SAMN39244120,PRJNA1060730,1/26/2024,amphibians
+134,common swift (primary hap 2021 refseq)[IGV],Apus apus,GCF_020740795.1_bApuApu2.pri.cur,SAMN22785356,PRJNA776336,11/4/2021,birds
+135,common tern (primary hap 2019)[IGV],Sterna hirundo,GCA_009819605.1_bSteHir1.pri,SAMN12369541,PRJNA558062,12/31/2019,birds
+136,common toad (primary hap 2021)[IGV],Bufo bufo,GCF_905171765.1_aBufBuf1.1,SAMEA7521636,PRJEB42168,1/28/2021,amphibians
+137,common vampire bat (v2 HL8 primary hap 2022 genbank)[IGV],Desmodus rotundus,GCA_022682495.2_HLdesRot8A.1,SAMN24116476,PRJNA789528,3/24/2022,mammals
+138,common wall lizard (hap1 2024)[IGV],Podarcis muralis,GCA_964188315.1_rPodMur119.hap1.1,SAMEA115336776,PRJEB76737,6/21/2024,reptiles
+139,common whitefish (fCorLav1.hap1.1 2024)[IGV],Coregonus lavaretus,GCA_964263955.1_fCorLav1.hap1.1,SAMEA111528661,PRJEB80005,9/15/2024,fish
+140,common yellowthroat (primary hap 2019)[IGV],Geothlypis trichas,GCA_009764595.1_bGeoTri1.pri,SAMN12631222,PRJNA589703,12/19/2019,birds
+141,convict blenny (primary hap 2021)[IGV],Pholidichthys leucotaenia,GCA_020510985.1_fPhoLeu1.pri,SAMN12623617,PRJNA749575,10/15/2021,fish
+142,copperband butterflyfish (primary hap 2021)[IGV],Chelmon rostratus,GCF_017976325.1_fCheRos1.pri,SAMN12623620,PRJNA561969,4/15/2021,fish
+143,corkwing wrasse (primary hap 2022)[IGV],Symphodus melops,GCA_947650265.1_fSymMel2.1,SAMEA12219485,PRJEB58352,12/21/2022,fish
+144,corroboree frog (hap2 2023 refseq)[IGV],Pseudophryne corroboree,GCF_028390025.1_aPseCor3.hap2,SAMN32631236,PRJNA921726,2/6/2023,amphibians
+145,Cory's shearwater (hap1.2 2024)[IGV],Calonectris borealis,GCA_964195595.2_bCalBor7.hap1.2,SAMEA114294356,PRJEB77030,7/24/2024,birds
+146,crab-eating macaque (582-1 2024)[IGV],Macaca fascicularis,GCF_037993035.1_T2T-MFA8v1.0,SAMN38317298,PRJNA1037719,4/5/2024,primates
+147,crested bigscale (hap1.1 2025)[IGV],Poromitra crassiceps,GCA_964638095.1_fPorCra3.hap1.1,SAMEA8748810,PRJEB83292,1/2/2025,fish
+148,crested eagle (hap2 2024)[IGV],Morphnus guianensis,GCA_045345515.1_bMorGui1_haplotype_2,SAMN44513986,PRJNA1180117,12/2/2024,birds
+149,crested weedfish (hap1 OG76 2025)[IGV],Cristiceps australis,GCA_049082185.1_fCriAus1.1_haplotype_1,SAMN40589650,PRJNA1090820,3/27/2025,fish
+150,Cretan wall lizard (primary hap 2023)[IGV],Podarcis cretensis,GCA_951804945.1_rPodCre2.1,SAMEA12110019,PRJEB62765,6/2/2023,reptiles
+151,Crete spiny mouse (2024)[IGV],Acomys minous,GCA_964271855.1_mAcoMin1,SAMEA112751364,PRJEB77133,10/3/2024,mammals
+152,crucian carp (primary hap 2023 refseq)[IGV],Carassius carassius,GCF_963082965.1_fCarCar2.1,SAMEA11296534,PRJEB64837,8/9/2023,fish
+153,cuckoo roller (hap2 2023)[IGV],Leptosomus discolor,GCA_034619465.1_bLepDis1.hap2,SAMN37284216,PRJNA1013355,12/27/2023,birds
+154,cuckoo wrasse (primary hap 2023)[IGV],Labrus mixtus,GCF_963584025.1_fLabMix1.1,SAMEA111562155,PRJEB68165,11/5/2023,fish
+155,cunner (primary hap 2021)[IGV],Tautogolabrus adspersus,GCA_020745685.1_fTauAds1.pri.cur,SAMN22589422,PRJNA774878,11/5/2021,fish
+156,cyclops roundleaf bat (Cote d'Ivoire 20210929_DDa primary hap 2024)[IGV],Doryrhina cyclops,GCA_043880285.1_ASM4388028v1,SAMN33372470,PRJNA936821,10/28/2024,mammals
+157,Dalmatian pelican (primary hap 2023)[IGV],Pelecanus crispus,GCA_030463565.1_bPelCri1.pri,SAMN35784560,PRJNA984931,7/18/2023,birds
+158,dark-edged splitfin (DD_20200921_A 2022 refseq)[IGV],Girardinichthys multiradiatus,GCF_021462225.1_DD_fGirMul_XY1,SAMN22242658,PRJNA768329,2/24/2022,fish
+159,Daubenton's bat (primary hap 2023 refseq)[IGV],Myotis daubentonii,GCF_963259705.1_mMyoDau2.1,SAMEA9921455,PRJEB65246,8/20/2023,mammals
+160,denticle herring (v2 2020)[IGV],Denticeps clupeoides,GCA_900700375.2_fDenClu1.2,SAMEA104129917,PRJEB31545,7/31/2020,fish
+161,diamondback terrapin (hap1 2023 refseq)[IGV],Malaclemys terrapin pileata,GCF_027887155.1_rMalTer1.hap1,SAMN31394215,PRJNA895896,1/18/2023,reptiles
+162,dog (German shepard Mischka 2020)[IGV],Canis lupus familiaris,GCF_011100685.1_UU_Cfam_GSD_1.0,SAMN13230619,PRJNA587469,3/10/2020,mammals
+163,Domestic goose (bAnsAns1.hap1.1 2024)[IGV],Anser anser,GCA_964211835.1_bAnsAns1.hap1.1,SAMEA113398854,PRJEB78491,7/31/2024,birds
+164,dorado (hap2 2023 refseq)[IGV],Salminus brasiliensis,GCF_030463535.1_fSalBra1.hap2,SAMN35075251,PRJNA972453,7/14/2023,fish
+165,downy woodpecker (primary hap 2020)[IGV],Dryobates pubescens,GCF_014839835.1_bDryPub1.pri,SAMN12629497,PRJNA561991,10/2/2020,birds
+166,dugong (hap1 mDugDug1 2023)[IGV],Dugong dugon,GCA_030035585.1_mDugDug1.hap1,SAMN33212336,PRJNA932812,5/18/2023,mammals
+167,East African grey crowned-crane (primary hap 2020)[IGV],Balearica regulorum gibbericeps,GCA_011004875.1_bBalReg1.pri,SAMN12615749,PRJNA561890,3/5/2020,birds
+168,Eastern black-eared wheatear (GR-GAL-2019-014 2023)[IGV],Oenanthe melanoleuca,GCF_029582105.1_OMel1.0,SAMN33408179,PRJNA937434,4/6/2023,birds
+169,eastern cottontail (primary hap 2023)[IGV],Sylvilagus floridanus,GCA_949820135.1_mSylFlo1.10,SAMEA13607423,PRJEB61298,4/19/2023,mammals
+170,eastern happy (primary hap 2024)[IGV],Astatotilapia calliptera,GCA_964374335.1_fAstCal68.1,SAMEA112818850,PRJEB82982,12/1/2024,fish
+171,eastern happy (v3 2021)[IGV],Astatotilapia calliptera,GCA_900246225.5_fAstCal1.3,SAMEA104026430,PRJEB24325,4/24/2021,fish
+172,eastern musk turtle (primary hap 2023)[IGV],Sternotherus odoratus,GCA_032164245.1_rSteOdo2_p1.0,SAMN36942441,PRJNA1016400,9/29/2023,reptiles
+173,eastern narrow-mouthed toad (primary haplotype 2023)[IGV],Gastrophryne carolinensis,GCA_027917425.1_aGasCar1.pri,SAMN31805274,PRJNA916748,1/18/2023,amphibians
+174,Egyptian rousette (v1 2020 refseq)[IGV],Rousettus aegyptiacus,GCF_014176215.1_mRouAeg1.p,SAMN14734550,PRJNA628585,8/7/2020,mammals
+175,electric eel (primary hap 2020 refseq)[IGV],Electrophorus electricus,GCF_013358815.1_fEleEle1.pri,SAMN12623625,PRJNA561981,6/23/2020,fish
+176,electric eel (QZ-2024a 2024)[IGV],Electrophorus electricus,GCA_041902795.1_ASM4190279v1,SAMN42883346,PRJNA1141219,9/12/2024,fish
+177,elegant crested-tinamou (YG026_01 primary hap 2025)[IGV],Eudromia elegans,GCA_047922985.1_bEudEle1_v1.hap1,SAMN46865137,PRJNA1224799,2/20/2025,birds
+178,emu (hap1 2024)[IGV],Dromaius novaehollandiae,GCF_036370855.1_bDroNov1.hap1,SAMN39262816,PRJNA1061216,2/26/2024,birds
+179,emu (v2 ZJU1.0 2023)[IGV],Dromaius novaehollandiae,GCA_016128335.2_ZJU2.0,SAMN15183959,PRJNA638233,1/13/2023,birds
+180,epaulette shark (primary hap 2021 refseq)[IGV],Hemiscyllium ocellatum,GCF_020745735.1_sHemOce1.pat.X.cur.,SAMN22550098,PRJNA774310,11/5/2021,sharks
+181,ermine (2020)[IGV],Mustela erminea,GCF_009829155.1_mMusErm1.Pri,SAMN12611999,PRJNA561931,1/3/2020,mammals
+182,Eurasian badger (v3.1 2021)[IGV],Meles meles,GCF_922984935.1_mMelMel3.1_paternal_haplotype,SAMEA7524400,PRJEB49353,12/19/2021,mammals
+183,Eurasian collared-dove (bStrDea1.hap1.1 2024)[IGV],Streptopelia decaocto,GCA_964273445.1_bStrDea1.hap1.1,SAMEA113398962,PRJEB80767,10/4/2024,birds
+184,Eurasian crane (hap1 2024)[IGV],Grus grus,GCA_964106855.1_bGruGru1.hap1.1,SAMEA113398837,PRJEB75999,6/6/2024,birds
+185,Eurasian curlew (hap1 2024)[IGV],Numenius arquata,GCA_964106895.1_bNumArq3.hap1.1,SAMEA112693994,PRJEB75987,6/6/2024,birds
+186,Eurasian minnow (primary hap 2023)[IGV],Phoxinus phoxinus,GCA_949152265.1_fPhoPho1.1,SAMEA11296539,PRJEB59820,4/8/2023,fish
+187,Eurasian nightjar (primary hap 2021)[IGV],Caprimulgus europaeus,GCA_907165065.1_bCapEur3.1,SAMEA7524394,PRJEB44540,5/17/2021,birds
+188,Eurasian red squirrel (v1.2 2020)[IGV],Sciurus vulgaris,GCA_902686455.2_mSciVul1.2,SAMEA994733,PRJEB35380,7/31/2020,mammals
+189,Eurasian river otter (2020)[IGV],Lutra lutra,GCF_902655055.1_mLutLut1.2,SAMEA994731,PRJEB35339,7/31/2020,mammals
+190,Eurasian spoonbill (hap1.1 2025)[IGV],Platalea leucorodia,GCA_965183815.1_bPlaLeu2.hap1.1,SAMEA112468120,PRJEB86379,3/4/2025,birds
+191,Eurasian water vole (v2 2021)[IGV],Arvicola amphibius,GCF_903992535.2_mArvAmp1.2,SAMEA994740,PRJEB39550,5/15/2021,mammals
+192,European chub (primary hap 2023)[IGV],Squalius cephalus,GCA_949319135.1_fSquCep2.1,SAMEA11296547,PRJEB60239,4/8/2023,fish
+193,European common frog (2021)[IGV],Rana temporaria,GCF_905171775.1_aRanTem1.1,SAMEA7521635,PRJEB42171,1/28/2021,amphibians
+194,European conger (primary hap 2023 refseq)[IGV],Conger conger,GCF_963514075.1_fConCon1.1,SAMEA12219431,PRJEB66426,9/29/2023,fish
+195,European eel (primary hap 2020 refseq)[IGV],Anguilla anguilla,GCF_013347855.1_fAngAng1.pri,SAMN12623627,PRJNA561979,6/18/2020,fish
+196,European flounder (primary hap 2023 refseq)[IGV],Platichthys flesus,GCF_949316205.1_fPlaFle2.1,SAMEA110026475,PRJEB60141,4/5/2023,fish
+197,European golden plover (primary hap 2021)[IGV],Pluvialis apricaria,GCA_017639485.1_bPluApr1.pri,SAMN18353970,PRJNA715924,3/30/2021,birds
+198,European harvest mouse (primary hap 2024)[IGV],Micromys minutus,GCA_963924665.1_mMicMin1.1,SAMEA112468042,PRJEB72093,1/29/2024,mammals
+199,European leaf-toed gecko (hap1 2023)[IGV],Euleptes europaea,GCF_029931775.1_rEulEur1.hap1,SAMN32622440,PRJNA919166,5/15/2023,reptiles
+200,European mink (primary hap 2023 refseq)[IGV],Mustela lutreola,GCF_030435805.1_mMusLut2.pri,SAMN35784236,PRJNA984926,7/13/2023,mammals
+201,European mole (hap1 2024)[IGV],Talpa europaea,GCA_964194135.1_mTalEur1.hap1.1,SAMEA112468127,PRJEB76907,6/28/2024,mammals
+202,European pine marten (primary hap 2023)[IGV],Martes martes,GCA_963455335.1_mMarMar1.1,SAMEA14268932,PRJEB65998,9/20/2023,mammals
+203,European plaice (primary hap 2022 refseq)[IGV],Pleuronectes platessa,GCF_947347685.1_fPlePla1.1,SAMEA13853390,PRJEB57577,11/29/2022,fish
+204,European pond turtle (hap1 2023 refseq)[IGV],Emys orbicularis,GCF_028017835.1_rEmyOrb1.hap1,SAMN31805221,PRJNA919152,1/30/2023,reptiles
+205,European river lamprey (primary hap 2024)[IGV],Lampetra fluviatilis,GCA_964198595.1_kcLamFluv1.1,SAMEA111528664,PRJEB77461,7/13/2024,otherChordates
+206,European robin (primary hap 2021)[IGV],Erithacus rubecula,GCA_903797595.2_bEriRub2.2,SAMEA4760689,PRJEB38658,5/3/2021,birds
+207,European shag (primary hap 2023)[IGV],Phalacrocorax aristotelis,GCA_949628215.1_bGulAri2.1,SAMEA10059652,PRJEB60539,4/8/2023,birds
+208,European shrew (primary hap 2023)[IGV],Sorex araneus,GCF_027595985.1_mSorAra2.pri,SAMN32477717,PRJNA916523,1/9/2023,mammals
+209,European smelt (primary hap 2023 refseq)[IGV],Osmerus eperlanus,GCF_963692335.1_fOsmEpe2.1,SAMEA14448128,PRJEB70540,12/11/2023,fish
+210,European snow vole (primary hap 2023 refseq)[IGV],Chionomys nivalis,GCF_950005125.1_mChiNiv1.1,SAMEA13217622,PRJEB61598,5/1/2023,mammals
+211,European sprat (primary hap 2023)[IGV],Sprattus sprattus,GCA_963457725.1_fSprSpr1.1,SAMEA111562173,PRJEB66150,9/20/2023,fish
+212,European starfish (2020)[IGV],Asterias rubens,GCF_902459465.1_eAstRub1.3,SAMEA994741,PRJEB33974,2/12/2020,echinoderm
+213,European suslik (primary hap 2024)[IGV],Spermophilus citellus,GCA_964194105.1_mSpeCit3.1,SAMEA10332752,PRJEB76892,6/28/2024,mammals
+214,European turtle dove (v1.2 2021)[IGV],Streptopelia turtur,GCA_901699155.2_bStrTur1.2,SAMEA994735,PRJEB32724,5/17/2021,birds
+215,European woodmouse (2022 refseq)[IGV],Apodemus sylvaticus,GCF_947179515.1_mApoSyl1.1,SAMEA7702024,PRJEB56948,10/28/2022,mammals
+216,fallow deer (maternal hap SK-2024 2025)[IGV],Dama dama,GCA_048126745.1_DamDam1_v1.mat,SAMN36735489,PRJNA1148282,2/27/2025,mammals
+217,false killer whale (hap1 2024 refseq)[IGV],Pseudorca crassidens,GCF_039906515.1_mPseCra1.hap1,SAMN41253811,PRJNA1108771,5/31/2024,mammals
+218,fat-tailed dunnart (SCR6 hap1 2025)[IGV],Sminthopsis crassicaudata,GCA_048593235.1_ASM4859323v1,SAMN47327922,PRJNA1235423,3/17/2025,mammals
+219,Filfola wall lizard (rPodFil1.hap1.1 2024)[IGV],Podarcis filfolensis,GCA_964270895.1_rPodFil1.hap1.1,SAMEA113403362,PRJEB80628,9/29/2024,reptiles
+220,fin whale (hap1.1 2025)[IGV],Balaenoptera physalus,GCA_965194825.1_mBalPhy2.hap1.1,SAMEA114493136,PRJEB86467,3/10/2025,mammals
+221,fire-bellied toad (primary hap 2023 refseq)[IGV],Bombina bombina,GCF_027579735.1_aBomBom1.pri,SAMN32378350,PRJNA915412,1/9/2023,amphibians
+222,flatback sea turtle (hap1 2025)[IGV],Natator depressus,GCA_965152275.1_rNatDep2.hap1,SAMN46282745,PRJNA1211699,2/16/2025,reptiles
+223,flavescent peacock cichlid (primary hap 2025)[IGV],Aulonocara stuartgranti,GCA_965226115.1_fAulStu2.1,SAMEA112818851,PRJEB87562,3/27/2025,fish
+224,Fleay's barred frog (hap1 2024)[IGV],Mixophyes fleayi,GCA_038048845.1_aMixFle1.hap1,SAMN39657083,PRJNA1071269,4/17/2024,amphibians
+225,flier cichlid (MPI-CPG 2019 refseq)[IGV],Archocentrus centrarchus,GCF_007364275.1_fArcCen1,SAMN09948522,PRJNA489129,8/1/2019,fish
+226,Florida worm lizard (hap2 2023 refseq)[IGV],Rhineura floridana,GCF_030035675.1_rRhiFlo1.hap2,SAMN34105704,PRJNA953090,5/22/2023,reptiles
+227,freshwater garfish (primary hap 2020)[IGV],Xenentodon cancila,GCA_014839995.1_fXenCan1.pri,SAMN12623622,PRJNA561973,10/2/2020,fish
+228,frog A.baeobatrachus (hap1 2025)[IGV],Anomaloglossus baeobatrachus,GCA_048569485.1_aAnoBae1.hap1,SAMN46966667,PRJNA1226914,3/13/2025,amphibians
+229,Gaboon caecilian (v1.2 2021 genbank)[IGV],Geotrypetes seraphini,GCA_902459505.2_aGeoSer1.2,SAMEA104387963,PRJEB33992,4/24/2021,amphibians
+230,garden warbler (primary hap 2020)[IGV],Sylvia borin,GCA_014839755.1_bSylBor1.pri,SAMN12618613,PRJNA561945,10/2/2020,birds
+231,Geoffroy's bat (hap1.1 2025)[IGV],Myotis emarginatus,GCA_965115925.1_mMyoEma1.hap1.1,SAMEA115534660,PRJEB85111,1/24/2025,mammals
+232,gharial (hap2 2023)[IGV],Gavialis gangeticus,GCA_030020295.1_rGavGan2.hap2,SAMN34116453,PRJNA953442,5/22/2023,reptiles
+233,giant grouper (andai-2023 2024)[IGV],Epinephelus lanceolatus,GCA_041903045.1_ASM4190304v1,SAMN41784231,PRJNA1122338,9/12/2024,fish
+234,giant manta (hap1 2023 refseq)[IGV],Mobula birostris,GCF_030028105.1_sMobBir1.hap1,SAMN32746370,PRJNA924117,5/22/2023,sharks
+235,giant South American river turtle (hap2 2024)[IGV],Podocnemis expansa,GCA_045364815.1_rPodExp1_haplotype_2,SAMN44516642,PRJNA1180209,12/2/2024,reptiles
+236,gilthead seabream (v2 2021)[IGV],Sparus aurata,GCA_900880675.2_fSpaAur1.2,SAMEA104384835,PRJEB31901,4/24/2021,fish
+237,golden eagle (v1.4 2021)[IGV],Aquila chrysaetos chrysaetos,GCF_900496995.4_bAquChr1.4,SAMEA994725,PRJEB27699,3/26/2021,birds
+238,golden mantella (hap1 2025)[IGV],Mantella aurantiaca,GCA_048565345.1_aManAur1.hap1,SAMN46714743,PRJNA1220198,3/12/2025,amphibians
+239,golden parakeet (hap1 2024)[IGV],Guaruba guarouba,GCA_045345405.1_bGuaGua1_haplotype_1,SAMN44514542,PRJNA1180119,12/2/2024,birds
+240,golden spiny mouse (2020)[IGV],Acomys russatus,GCF_903995435.1_mAcoRus1.1,SAMEA104026431,PRJEB39768,8/21/2020,mammals
+241,golden-mantled ground squirrel (hap1 2025)[IGV],Callospermophilus lateralis,GCA_048772815.1_mCalLat2.hap1,SAMN47326584,PRJNA1235320,3/21/2025,mammals
+242,Goodes thornscrub tortoise (Sinaloan 2019)[IGV],Gopherus evgoodei,GCF_007399415.2_rGopEvg1_v1.p,SAMN03496275,PRJNA489103,7/25/2019,reptiles
+243,Grand Cayman blue iguana (hap1 2023)[IGV],Cyclura pinguis,GCA_030412105.1_rCycPin1.hap1,SAMN35151422,PRJNA973807,7/7/2023,reptiles
+244,gray seal (hap1.1 2025)[IGV],Halichoerus grypus,GCA_964656455.1_mHalGry1.hap1.1,SAMEA115427674,PRJEB83434,1/2/2025,mammals
+245,gray short-tailed opossum (mMonDom1 primary hap 2023 refseq)[IGV],Monodelphis domestica,GCF_027887165.1_mMonDom1.pri,SAMN31801966,PRJNA915592,1/18/2023,mammals
+246,gray squirrel (2020)[IGV],Sciurus carolinensis,GCF_902686445.1_mSciCar1.2,SAMEA994726,PRJEB35386,7/31/2020,mammals
+247,gray wolf (2021)[IGV],Canis lupus,GCA_905319855.2_mCanLor1.2,SAMEA7532739,PRJEB43200,3/26/2021,mammals
+248,great cormorant (primary hap 2024 refseq)[IGV],Phalacrocorax carbo,GCF_963921805.1_bPhaCar2.1,SAMEA8228692,PRJEB71801,2/9/2024,birds
+249,great fruit-eating bat (hap1 2024)[IGV],Artibeus intermedius,GCA_038363145.1_mArtInt1.hap1,SAMN40002248,PRJNA1080656,4/22/2024,mammals
+250,great fruit-eating bat (v2 hap1 2024)[IGV],Artibeus lituratus,GCA_038363095.2_mArtLit.hap1,SAMN40002247,PRJNA1080658,5/21/2024,mammals
+251,great potoo (primary hap 2020 refseq)[IGV],Nyctibius grandis,GCF_013368605.1_bNycGra1.pri,SAMN12622411,PRJNA562020,6/23/2020,birds
+252,great scallop (2019)[IGV],Pecten maximus,GCF_902652985.1_xPecMax1.1,SAMEA994736,PRJEB35330,11/26/2019,molluscs
+253,great white shark (primary hap 2021)[IGV],Carcharodon carcharias,GCF_017639515.1_sCarCar2.pri,SAMN12629504,PRJNA562007,3/30/2021,sharks
+254,greater argentine (primary hap 2023)[IGV],Argentina silus,GCA_951799395.1_fArgSil1.1,SAMEA110137623,PRJEB62529,5/27/2023,fish
+255,greater horseshoe bat (mRhiFer1 2020)[IGV],Rhinolophus ferrumequinum,GCA_014108255.1_mRhiFer1.p,SAMN14734547,PRJNA628581,8/13/2020,mammals
+256,greater horseshoe bat (v2 MPI-CBG 2019)[IGV],Rhinolophus ferrumequinum,GCF_004115265.2_mRhiFer1_v1.p,SAMN09948510,PRJNA489106,5/16/2019,mammals
+257,greater mouse-eared bat (2020 Bat1K)[IGV],Myotis myotis,GCF_014108235.1_mMyoMyo1.p,SAMN14734277,PRJNA628559,8/7/2020,mammals
+258,greater mouse-tailed bat (20210906_DDa primary hap 2024)[IGV],Rhinopoma microphyllum,GCA_043880545.1_ASM4388054v1,SAMN33421188,PRJNA937902,10/28/2024,mammals
+259,greater pipefish (v1.2 2020 refseq)[IGV],Syngnathus acus,GCF_901709675.1_fSynAcu1.2,SAMEA104381750,PRJEB32741,7/31/2020,fish
+260,greater sac-winged bat (primary hap 2024 refseq)[IGV],Saccopteryx bilineata,GCF_036850765.1_mSacBil1_pri_phased_curated,SAMN37288508,PRJNA1013202,2/26/2024,mammals
+261,greater sand-eel (primary hap 2023)[IGV],Hyperoplus immaculatus,GCA_949357725.1_fHypImm3.1,SAMEA13854416,PRJEB60328,4/8/2023,fish
+262,greater scaup (hap1 2025)[IGV],Aythya marila,GCA_965140915.1_bAytMar2.hap1.1,SAMEA115433010,PRJEB85746,2/13/2025,birds
+263,green sea turtle (v2 primary hap 2021)[IGV],Chelonia mydas,GCF_015237465.2_rCheMyd1.pri.v2,SAMN12612360,PRJNA561941,7/15/2021,reptiles
+264,grey gurnard (primary hap 2023)[IGV],Eutrigla gurnardus,GCA_963514095.1_fEutGur1.1,SAMEA111562159,PRJEB66429,9/29/2023,fish
+265,grey whale (primary hap 2023 refseq)[IGV],Eschrichtius robustus,GCF_028021215.1_mEscRob2.pri,SAMN32629250,PRJNA921702,1/31/2023,mammals
+266,gudgeon (primary hap 2023)[IGV],Gobio gobio,GCA_949357685.1_fGobGob1.1,SAMEA11296538,PRJEB60324,4/8/2023,fish
+267,gyrfalcon (primary hap 2020)[IGV],Falco rusticolus,GCF_015220075.1_bFalRus1.pri,SAMN12629496,PRJNA561988,11/3/2020,birds
+268,Hanaki's dwarf bat (2024)[IGV],Pipistrellus hanaki,GCA_964339955.1_mPipHan1.1,SAMEA115799862,PRJEB77246,11/14/2024,mammals
+269,harbor porpoise (primary hap 2024 refseq)[IGV],Phocoena phocoena,GCF_963924675.1_mPhoPho1.1,SAMEA111380536,PRJEB72090,1/29/2024,mammals
+270,Harpy eagle (primary hap 2022 refseq)[IGV],Harpia harpyja,GCF_026419915.1_bHarHar1_primary_haplotype,SAMN31530492,PRJNA896141,11/27/2022,birds
+271,Hawaiian crow (primary hap 2021 refseq)[IGV],Corvus hawaiiensis,GCF_020740725.1_bCorHaw1.pri.cur,SAMN22550278,PRJNA774314,11/4/2021,birds
+272,hawksbill sea turtle (hap1 2025)[IGV],Eretmochelys imbricata,GCA_965152235.1_rEreImb1.hap1,SAMN46283036,PRJNA1211707,4/10/2025,reptiles
+273,hazel dormouse (primary hap 2023)[IGV],Muscardinus avellanarius,GCA_963383645.1_mMusAve1.1,SAMEA110180654,PRJEB65338,8/26/2023,mammals
+274,hemichordates Saccoglossus HW-2024a (v2 hap1 2025)[IGV],Saccoglossus sp. HW-2024a,GCA_040954625.2_keBalMisa1.hap1,SAMN40579982,PRJNA1090636,3/27/2025,invertebrate
+275,herring gull (hap1 2024)[IGV],Larus argentatus,GCA_964417175.1_bLarArg3.hap1.1,SAMEA115168456,PRJEB83061,12/5/2024,birds
+276,hippopotamus (v2 hap2 2023 refseq)[IGV],Hippopotamus amphibius kiboko,GCF_030028045.1_mHipAmp2.hap2,SAMN33342074,PRJNA936168,5/18/2023,mammals
+277,hoatzin (hap1 2023)[IGV],Opisthocomus hoazin,GCA_030867145.1_bOpiHoa1.hap1,SAMN37055462,PRJNA1007258,8/24/2023,birds
+278,honeycomb rockfish (primary hap 2020)[IGV],Sebastes umbrosus,GCF_015220745.1_fSebUmb1.pri,SAMN12629503,PRJNA562005,11/3/2020,fish
+279,horn shark (hap2 2024)[IGV],Heterodontus francisci,GCA_036365495.1_sHetFra1.hap2,SAMN39432692,PRJNA1064417,2/6/2024,sharks
+280,horn shark (sHetFra1hap1 2024)[IGV],Heterodontus francisci,GCF_036365525.1_sHetFra1.hap1,SAMN39432692,PRJNA1064416,2/6/2024,sharks
+281,horse (paternal hap 2024)[IGV],Equus caballus,GCA_036426135.1_mEquCab1.pat,SAMN39296386,PRJNA1064424,2/7/2024,mammals
+282,hourglass treefrog (paternal 2023 refseq)[IGV],Dendropsophus ebraccatus,GCF_027789765.1_aDenEbr1.pat,SAMN32145295,PRJNA910819,1/13/2023,amphibians
+283,house finch (primary hap 2022 refseq)[IGV],Haemorhous mexicanus,GCF_027477595.1_bHaeMex1.pri,SAMN28453576,PRJNA839499,12/29/2022,birds
+284,house mouse (primary hap 2023)[IGV],Mus musculus,GCA_949316315.1_mMusMuc1.1,SAMEA112251260,PRJEB60144,4/8/2023,mammals
+285,house sparrow (hap1 2024 refseq)[IGV],Passer domesticus,GCF_036417665.1_bPasDom1.hap1,SAMN39255856,PRJNA1064421,2/7/2024,birds
+286,Humboldt's penguin (bSphHub1 primary hap 2022)[IGV],Spheniscus humboldti,GCA_027474245.1_bSphHub1.pri,SAMN28408465,PRJNA838343,12/28/2022,birds
+287,humpback whale (KW2013002 2024)[IGV],Megaptera novaeangliae,GCA_041834305.1_ASM4183430v1,SAMN41059645,PRJNA1103780,9/9/2024,mammals
+288,hybrid cattle (Angus x Brahman F1 Brahman haplotype 2018)[IGV],Bos indicus x Bos taurus,GCF_003369695.1_UOA_Brahman_1,SAMN08473802,PRJNA432857,11/30/2018,mammals
+289,Iberian parsley frog (aPelIbe1 2024)[IGV],Pelodytes ibericus,GCA_036172795.1_aPelIbe1.pri,SAMN37110875,PRJNA1008780,1/26/2024,amphibians
+290,Iberian ribbed newt (20211129_DDA 2022 genbank)[IGV],Pleurodeles waltl,GCA_026652325.1_ASM2665232v1,SAMN28911188,PRJNA847026,12/5/2022,amphibians
+291,Indian glassy fish (v2 2020)[IGV],Parambassis ranga,GCA_900634625.2_fParRan2.2,SAMEA4675621,PRJEB30257,7/31/2020,fish
+292,Indian roofed turtle (hap2 2024)[IGV],Pangshura tecta,GCA_045781085.1_rPanTec1.hap2,SAMN43277916,PRJNA1150337,12/6/2024,reptiles
+293,Indo-Pacific tarpon (2020)[IGV],Megalops cyprinoides,GCF_013368585.1_fMegCyp1.pri,SAMN12623619,PRJNA561967,6/23/2020,fish
+294,Inner Mongolia cashmere goat (2024)[IGV],Capra hircus,GCA_041735815.1_T2T-goat2.0,SAMN41386043,PRJNA1136434,9/4/2024,mammals
+295,intermediate horseshoe bat (China 20211001_DDa primary hap 2024)[IGV],Rhinolophus affinis,GCA_043728065.1_ASM4372806v1,SAMN33388345,PRJNA937077,10/24/2024,mammals
+296,intermediate roundleaf bat (primary hap 2023)[IGV],Hipposideros larvatus,GCA_031876335.1_mHipLar1.pri,SAMN36277597,PRJNA1006758,9/25/2023,mammals
+297,Italian wall lizard (rPodSic1.hap1.1 2024)[IGV],Podarcis siculus,GCA_964188175.1_rPodSic1.hap1.1,SAMEA115336774,PRJEB76730,6/21/2024,reptiles
+298,jackdaw (hap1.1 2025)[IGV],Coloeus monedula,GCA_965178545.1_bColMon1.hap1.1,SAMEA115433023,PRJEB86324,3/4/2025,birds
+299,jaguar (hap1 2025)[IGV],Panthera onca,GCA_046562885.1_mPanOnc1_haplotype_1,SAMN44524170,PRJNA1180582,1/8/2025,mammals
+300,Japanese sawshark (hap1 2024 refseq)[IGV],Pristiophorus japonicus,GCF_044704955.1_sPriJap1.hap1,SAMN44116980,PRJNA1170977,11/13/2024,sharks
+301,jewelled blenny (2019)[IGV],Salarias fasciatus,GCF_902148845.1_fSalaFa1.1,SAMEA4966329,PRJEB33184,7/3/2019,fish
+302,John dory (primary hap 2023)[IGV],Zeus faber,GCA_960531495.1_fZeuFab8.1,SAMEA111562156,PRJEB64533,7/26/2023,fish
+303,kagu (bRhyJub1 primary hap 2023)[IGV],Rhynochetos jubatus,GCA_027574665.1_bRhyJub1.pri,SAMN31802033,PRJNA916495,1/9/2023,birds
+304,kakapo (v2 Jane 2020 refseq)[IGV],Strigops habroptila,GCF_004027225.2_bStrHab1.2.pri,SAMN09948751,PRJNA489135,3/4/2020,birds
+305,killer whale (2022)[IGV],Orcinus orca,GCF_937001465.1_mOrcOrc1.1,SAMEA8800229,PRJEB52131,5/3/2022,mammals
+306,king vulture (hap1 2024)[IGV],Sarcoramphus papa,GCA_037962945.1_bSarPap1.hap1,SAMN40647026,PRJNA1093106,4/4/2024,birds
+307,koala (Bilbo 61053 2022)[IGV],Phascolarctos cinereus,GCA_003287225.2_phaCin_HiC,SAMN06198159,PRJNA359763,12/12/2022,mammals
+308,Korean giant-fin mudskipper (v1.2 primary hap 2023)[IGV],Periophthalmus magnuspinnatus,GCF_009829125.3_fPerMag1.2.pri,SAMN12629500,PRJNA561998,3/21/2023,fish
+309,Kuhl's pipistrelle (2020)[IGV],Pipistrellus kuhlii,GCF_014108245.1_mPipKuh1.p,SAMN14734388,PRJNA628567,8/7/2020,mammals
+310,lammergeier (bGypBar2 primary hap 2023)[IGV],Gypaetus barbatus,GCA_028022735.1_bGypBar2.pri,SAMN32256411,PRJNA912841,1/31/2023,birds
+311,lance-tailed manakin (2020)[IGV],Chiroxiphia lanceolata,GCF_009829145.1_bChiLan1.pri,SAMN12620979,PRJNA561943,1/3/2020,birds
+312,lancelets B.floridae x B.belcheri (bbbf 2021)[IGV],Branchiostoma belcheri,GCA_019207075.1_Bb-hap,SAMN13907882,PRJNA706157,7/13/2021,invertebrate
+313,lancelets B.floridae x B.japonicum (bjbf 2020)[IGV],Branchiostoma floridae,GCA_015852565.1_bf_hap-2,SAMN13896449,PRJNA647830,12/9/2020,invertebrate
+314,lanner falcon (bFalBia1 primary hap 2022 refseq)[IGV],Falco biarmicus,GCF_023638135.1_bFalBia1.pri,SAMN28688289,PRJNA842826,6/2/2022,birds
+315,lantern fish (primary hap 2024)[IGV],Nannobrachium achirus,GCA_963921795.1_fNanAch1.1,SAMEA12815432,PRJEB71797,2/9/2024,fish
+316,large tree shrew (BS70 2022)[IGV],Tupaia tana,GCA_026018925.1_mTupTan1,SAMN07678117,PRJNA782001,11/7/2022,mammals
+317,large-eye snaggletooth (primary hap 2023)[IGV],Borostomias antarcticus,GCA_949987555.1_fBorAnt1.1,SAMEA8748812,PRJEB61589,5/3/2023,fish
+318,largemouth bass (2-A1 2021)[IGV],Micropterus salmoides,GCA_019677235.1_HNU_Msal_1.0,SAMN15783178,PRJNA656383,8/19/2021,fish
+319,largescale foureyes (primary hap 2020)[IGV],Anableps anableps,GCA_014839685.1_fAnaAna1.pri,SAMN12623628,PRJNA561985,10/2/2020,fish
+320,Lataste's viper (primary hap 2022)[IGV],Vipera latastei,GCA_024294585.1_rVipLat1.pri,SAMN28408464,PRJNA838200,7/20/2022,reptiles
+321,least weasel (hap1.1 2025)[IGV],Mustela nivalis,GCA_964662115.1_mMusNiv2.hap1.1,SAMEA113398841,PRJEB83720,1/3/2025,mammals
+322,leatherback sea turtle (v4 primary hap 2021 refseq)[IGV],Dermochelys coriacea,GCF_009764565.3_rDerCor1.pri.v4,SAMN12629498,PRJNA561993,8/25/2021,reptiles
+323,lemon sole (primary hap 2024)[IGV],Microstomus kitt,GCA_964266715.1_fMicKit1.1,SAMEA114298639,PRJEB80479,9/26/2024,fish
+324,leopard gecko (TG4126 2023)[IGV],Eublepharis macularius,GCF_028583425.1_MPM_Emac_v1.0,SAMN31016422,PRJNA884264,2/10/2023,reptiles
+325,lesser black-backed gull (primary hap 2024)[IGV],Larus fuscus,GCA_963932225.1_bLarFus1.1,SAMEA112468039,PRJEB72328,2/7/2024,birds
+326,lesser Egyptian jerboa (2021)[IGV],Jaculus jaculus,GCF_020740685.1_mJacJac1.mat.Y.cur,SAMN20391724,PRJNA773797,11/4/2021,mammals
+327,lesser false vampire bat (Vietnam 20211001_DDb primary hap 2024)[IGV],Megaderma spasma,GCA_043880595.1_ASM4388059v1,SAMN33550865,PRJNA940047,10/28/2024,mammals
+328,lesser horseshoe bat (hap1 2024)[IGV],Rhinolophus hipposideros,GCA_964194185.1_mRhiHip2.hap1.1,SAMEA113980802,PRJEB76910,6/28/2024,mammals
+329,lesser kestrel (v2 2021)[IGV],Falco naumanni,GCF_017639655.2_bFalNau1.pat,SAMN16870685,PRJNA702666,3/30/2021,birds
+330,lesser noctule (v2 hap1 2025)[IGV],Nyctalus leisleri,GCA_964264875.2_mNycLei1.hap1.2,SAMEA114250308,PRJEB80299,4/3/2025,mammals
+331,lesser rhea (bPtePen1 primary hap 2023 refseq)[IGV],Rhea pennata,GCF_028389875.1_bPtePen1.pri,SAMN32606345,PRJNA918801,2/6/2023,birds
+332,lesser sac-winged bat (primary hap 2024 refseq)[IGV],Saccopteryx leptura,GCF_036850995.1_mSacLep1_pri_phased_curated,SAMN37390139,PRJNA1017170,2/26/2024,mammals
+333,lesser salmon catfish (primary hap 2023 refseq)[IGV],Neoarius graeffei,GCF_027579695.1_fNeoGra1.pri,SAMN28453209,PRJNA839496,1/9/2023,fish
+334,lesser sand-eel (primary hap 2023)[IGV],Ammodytes marinus,GCA_949987685.1_fAmmMar1.1,SAMEA110137622,PRJEB61584,5/3/2023,fish
+335,lesser weever (primary hap 2023)[IGV],Echiichthys vipera,GCA_963691815.1_fEchVip8.1,SAMEA112765695,PRJEB70560,12/7/2023,fish
+336,light-bulb sea squirt (2022)[IGV],Clavelina lepadiformis,GCA_947623445.1_kaClaLepa1.1,SAMEA7536527,PRJEB58329,12/19/2022,otherChordates
+337,limp eelpout (primary hap 2023)[IGV],Melanostigma gelatinosum,GCA_949748355.1_fMelGel1.1,SAMEA12815492,PRJEB60807,4/8/2023,fish
+338,little owl (hap1.1 2025)[IGV],Athene noctua,GCA_965140245.1_bAthNoc1.hap1.1,SAMEA114594456,PRJEB85708,2/13/2025,birds
+339,live sharksucker (v2 2021)[IGV],Echeneis naucrates,GCA_900963305.2_fEcheNa1.2,SAMEA4966390,PRJEB31992,4/24/2021,fish
+340,lizards B.pumilum (Western Cape Province hap1 2025)[IGV],Bradypodion pumilum,GCA_047715975.1_rBraPum1.hap1,SAMN35825189,PRJNA1172112,2/12/2025,reptiles
+341,lizards B.pumilum (Western Cape Province JTBG20231 2024)[IGV],Bradypodion pumilum,GCA_035047305.1_BraPum1.0,SAMN35825189,PRJNA986319,1/3/2024,reptiles
+342,lizards D.cf. smithi (hap1 2024)[IGV],Dibamus cf. smithi,GCA_046126795.1_rDibSmi1.hap1,SAMN44704469,PRJNA1190889,12/13/2024,reptiles
+343,lizards F.pardalis (Fpa_1 2023)[IGV],Furcifer pardalis,GCA_030440675.1_ASM3044067v1,SAMN35298317,PRJNA974816,7/12/2023,reptiles
+344,lizards P.bocagei (rPodBoc1.hap1.1 2024)[IGV],Podarcis bocagei,GCA_964188305.1_rPodBoc1.hap1.1,SAMEA115336769,PRJEB76738,6/21/2024,reptiles
+345,lizards P.erhardii (rPodErh1.hap1.1 2024)[IGV],Podarcis erhardii,GCA_964252035.1_rPodErh1.hap1.1,SAMEA115336771,PRJEB79339,8/31/2024,reptiles
+346,lizards P.melisellensis (rPodMel1.hap1.1 2024)[IGV],Podarcis melisellensis,GCA_964234715.1_rPodMel1.hap1.1,SAMEA115336775,PRJEB79071,8/31/2024,reptiles
+347,lizards P.pityusensis (rPodPit1.hap1.2 2024)[IGV],Podarcis pityusensis,GCA_964106645.2_rPodPit1.hap1.2,SAMEA114217797,PRJEB76014,7/6/2024,reptiles
+348,lizards P.vaucheri (hap1.1 2025)[IGV],Podarcis vaucheri,GCA_965113315.1_rPodVau1.hap1.1,SAMEA115336770,PRJEB85075,1/24/2025,reptiles
+349,loggerhead turtle (hap1 2025)[IGV],Caretta caretta,GCA_965140235.1_rCarCar1.hap1,SAMN46282778,PRJNA1211701,2/13/2025,reptiles
+350,long-finned pilot whale (v2 primary hap 2024 refseq)[IGV],Globicephala melas,GCF_963455315.2_mGloMel1.2,SAMEA111380538,PRJEB65996,9/7/2024,mammals
+351,long-tailed duck (primary hap 2024)[IGV],Clangula hyemalis,GCA_963989345.1_bClaHye2.1,SAMEA112468035,PRJEB73781,3/14/2024,birds
+352,long-tailed hermit (v2 PSU5 primary hap 2025)[IGV],Phaethornis superciliosus,GCA_023637945.2_bPhaSup1.pri,SAMN23532249,PRJNA785144,2/3/2025,birds
+353,longspined bullhead (.1 primary hap 2021)[IGV],Taurulus bubalis,GCA_910589615.1_fTauBub2.1,SAMEA7522994,PRJEB45317,7/7/2021,fish
+354,lumpfish (v1 primary hap 2019 refseq)[IGV],Cyclopterus lumpus,GCF_009769545.1_fCycLum1.pri,SAMN12629502,PRJNA562003,12/23/2019,fish
+355,Macqueen's bustard (maternal hap 2024)[IGV],Chlamydotis macqueenii,GCA_036417535.1_bChlMac1.mat,SAMN39296383,PRJNA1064422,2/7/2024,birds
+356,maguari stork (primary hap 2021)[IGV],Ciconia maguari,GCA_017639555.1_bCicMag1.pri,SAMN18353822,PRJNA715733,3/30/2021,birds
+357,Malawi cichlid R.sp.'chilingali' (2024)[IGV],Rhamphochromis sp. 'chilingali',GCA_963969265.1_fRhaChi2.1,SAMEA112818853,PRJEB72870,2/26/2024,fish
+358,mallard (hap1 2024)[IGV],Anas platyrhynchos,GCA_964188345.1_bAnaPla2.hap1.1,SAMEA113398833,PRJEB76742,6/21/2024,birds
+359,mallard (Pekin duck Z2 2020 Zhejiang U)[IGV],Anas platyrhynchos,GCF_015476345.1_ZJU1.0,SAMN15588841,PRJNA636121,11/23/2020,birds
+360,marbled rockcod (primary hap 2023)[IGV],Notothenia rossii,GCA_949606895.1_fNotRos5.1,SAMEA12815441,PRJEB60487,4/8/2023,fish
+361,marsupial mole (Waite Creek area ABTC07570 2025)[IGV],Notoryctes typhlops,GCA_048126345.1_UniMelb_NotTyph_v1.0,SAMN45131536,PRJNA1193092,2/26/2025,mammals
+362,Mauritius kestrel (primary hap 2023)[IGV],Falco punctatus,GCA_963210335.1_bFalPun1.1,SAMEA14356472,PRJEB65028,8/19/2023,birds
+363,Mauritius parakeet (primary hap 2023)[IGV],Psittacula echo,GCA_963264785.1_bPsiEch3.1,SAMEA12361725,PRJEB65273,8/20/2023,birds
+364,meadow viper (primary hap 2022)[IGV],Vipera ursinii,GCA_947247035.1_rVipUrs1.1,SAMEA12832258,PRJEB57183,10/30/2022,reptiles
+365,meadow vole (hap1 2024)[IGV],Microtus pennsylvanicus,GCA_037038515.1_mMicPen1.hap1,SAMN39894136,PRJNA1074849,3/6/2024,mammals
+366,Merriam's long-tongued bat (hap1 2024)[IGV],Glossophaga mutica,GCA_039655065.1_mGloMut1.hap1,SAMN40946060,PRJNA1099662,5/17/2024,mammals
+367,Mexican burrowing toad (hap1 2024)[IGV],Rhinophrynus dorsalis,GCA_037306005.1_aRhiDor1.hap1,SAMN40302865,PRJNA1085474,3/20/2024,amphibians
+368,Mexican gopher tortoise (WGS:JAMKFC01 2022)[IGV],Gopherus flavomarginatus,GCF_025201925.1_rGopFla2.mat.asm,SAMN24199108,PRJNA794188,9/15/2022,reptiles
+369,Mexican gray wolf (hap1 2025 refseq)[IGV],Canis lupus baileyi,GCF_048164855.1_mCanLup2.hap1,SAMN46796784,PRJNA1223036,2/27/2025,mammals
+370,Mexican tetra (ESR-SI-001 2022)[IGV],Astyanax mexicanus,GCF_023375975.1_AstMex3_surface,SAMN25965548,PRJNA807270,5/19/2022,fish
+371,milkfish (2019)[IGV],Chanos chanos,GCF_902362185.1_fChaCha1.1,SAMEA5159473,PRJEB33882,8/14/2019,fish
+372,mimic poison frog (primary hap 2023 refseq)[IGV],Ranitomeya imitator,GCF_032444005.1_aRanImi1.pri,SAMN32907850,PRJNA1013386,10/16/2023,amphibians
+373,minispotted lanternfish (primary hap 2023)[IGV],Gymnoscopelus microlampas,GCA_963454915.1_fGymMic1.1,SAMEA12815435,PRJEB65926,9/13/2023,fish
+374,minke whale (primary hap 2023 refseq)[IGV],Balaenoptera acutorostrata,GCF_949987535.1_mBalAcu1.1,SAMEA111380540,PRJEB61579,5/1/2023,mammals
+375,monito del monte (primary hap 2021 refseq)[IGV],Dromiciops gliroides,GCF_019393635.1_mDroGli1.pri,SAMN18857598,PRJNA728141,8/3/2021,mammals
+376,mute swan (v2 primary hap 2021)[IGV],Cygnus olor,GCF_009769625.2_bCygOlo1.pri.v2,SAMN12621369,PRJNA561960,3/31/2021,birds
+377,narwhal (Baffin Bay Population NGI 2022)[IGV],Monodon monoceros,GCA_005190385.3_NGI_Narwhal_2,SAMN10872456,PRJNA520934,11/9/2022,mammals
+378,Nathusius's pipistrelle (hap1.1 2025)[IGV],Pipistrellus nathusii,GCA_964656225.1_mPipNat1.hap1.1,SAMEA115534661,PRJEB83377,1/2/2025,mammals
+379,Natterer's bat (hap1.2 2025)[IGV],Myotis nattereri,GCA_964212035.2_mMyoNat1.hap1.2,SAMEA114614248,PRJEB78592,3/28/2025,mammals
+380,Nelson's sparrow (bAmmNel1 primary hap 2023 refseq)[IGV],Ammospiza nelsoni,GCF_027579445.1_bAmmNel1.pri,SAMN28421656,PRJNA839456,1/9/2023,birds
+381,New Caledonian crow (primary hap 2019)[IGV],Corvus moneduloides,GCF_009650955.1_bCorMon1.pri,SAMN12368441,PRJNA560983,11/14/2019,birds
+382,New Zealand spotty (primary hap refseq)[IGV],Notolabrus celidotus,GCF_009762535.1_fNotCel1.pri,SAMN12623201,PRJNA561956,12/18/2019,fish
+383,Nicobar pigeon (hap1 2024 refseq)[IGV],Caloenas nicobarica,GCF_036013445.1_bCalNic1.hap1,SAMN39256628,PRJNA1061158,1/26/2024,birds
+384,nine-banded armadillo (v2 hap2 2023)[IGV],Dasypus novemcinctus,GCF_030445035.2_mDasNov1.1.hap2,SAMN32738980,PRJNA923800,7/13/2023,mammals
+385,ninespine stickleback (primary hap 2023 refseq)[IGV],Pungitius pungitius,GCF_949316345.1_fPunPun2.1,SAMEA11296545,PRJEB60134,4/8/2023,fish
+386,North African catfish (Netherlands MV-2021 primary hap 2022)[IGV],Clarias gariepinus,GCA_024256435.1_CGAR_Hap1,SAMN27021044,PRJNA820763,7/13/2022,fish
+387,North American deer mouse (MVZ:Mamm:240117 primary hap 2022)[IGV],Peromyscus maniculatus sonoriensis,GCA_026229955.1_mPerMan1.0.p,SAMN29044276,PRJNA851174,11/14/2022,mammals
+388,North American porcupine (mEreDor1 primary hap 2023)[IGV],Erethizon dorsatum,GCA_028451465.1_mEreDor1.pri,SAMN32359106,PRJNA915121,2/6/2023,mammals
+389,North Atlantic right whale (hap2 + XY 2023 refseq)[IGV],Eubalaena glacialis,GCF_028564815.1_mEubGla1.1.hap2._XY,SAMN32746534,PRJNA924128,2/9/2023,mammals
+390,North Island brown kiwi (hap1 2024 refseq)[IGV],Apteryx mantelli,GCF_036417845.1_bAptMan1.hap1,SAMN39257886,PRJNA1061176,2/6/2024,birds
+391,northern bat (primary hap 2023)[IGV],Cnephaeus nilssonii,GCA_951640355.1_mEptNil1.1,SAMEA14098186,PRJEB62200,5/18/2023,mammals
+392,northern black mastiff bat (mMolNig1 2022)[IGV],Molossus nigricans,GCA_026936385.1_BBF_mMolNig1_v1,SAMN31835895,PRJNA904257,12/16/2022,mammals
+393,northern black mastiff bat (mMolNig1hap1 2024)[IGV],Molossus nigricans,GCA_039880945.1_mMolNig1.hap1,SAMN40002246,PRJNA1093103,5/29/2024,mammals
+394,northern bottlenose whale (primary hap 2023)[IGV],Hyperoodon ampullatus,GCA_949752795.1_mHypAmp2.1,SAMEA10839125,PRJEB60895,4/8/2023,mammals
+395,northern cavefish (hap1 2024)[IGV],Amblyopsis spelaea,GCA_046255685.1_fAmbSpe1.hap1,SAMN45063415,PRJNA1190973,12/23/2024,fish
+396,northern gannet (hap2 2023)[IGV],Morus bassanus,GCA_031468815.1_bMorBas2.hap2,SAMN37096299,PRJNA1009681,9/15/2023,birds
+397,northern goshawk (v2 primary hap 2022 genbank)[IGV],Astur gentilis,GCA_929443795.2_bAccGen1.2,SAMEA8235650,PRJEB50702,10/27/2022,birds
+398,northern gundi (hap1 2025)[IGV],Ctenodactylus gundi,GCA_048771875.1_mCteGun2.hap1,SAMN47326412,PRJNA1235316,3/21/2025,mammals
+399,northern lapwing (hap1.1 2025)[IGV],Vanellus vanellus,GCA_965231255.1_bVanVan1.hap1.1,SAMEA113398832,PRJEB87634,3/28/2025,birds
+400,northern pike (primary hap 2020 refseq)[IGV],Esox lucius,GCF_011004845.1_fEsoLuc1.pri,SAMN12623624,PRJNA561977,3/5/2020,fish
+401,northern pintail (primary hap 2024 refseq)[IGV],Anas acuta,GCF_963932015.1_bAnaAcu1.1,SAMEA112468036,PRJEB72290,2/7/2024,birds
+402,northern woolly horseshoe bat (20210929_DDc primary hap 2024)[IGV],Rhinolophus perniger lanosus,GCA_043748575.1_ASM4374857v1,SAMN33438666,PRJNA937181,10/24/2024,mammals
+403,Norway rat BN7.2[IGV],Rattus norvegicus,GCF_015227675.2_mRatBN7.2,SAMN16261960,PRJNA662791,11/10/2020,mammals
+404,Obi paradise-crow (lycPyr6 2020)[IGV],Lycocorax pyrrhopterus obiensis,GCA_014706295.1_ASM1470629v1,SAMN15881065,PRJNA604967,9/23/2020,birds
+405,ocellated dragonet (captive hap1 2024)[IGV],Neosynchiropus ocellatus,GCA_044231665.1_SynOce1_v1.hap1,SAMN43082349,PRJNA1148392,11/4/2024,fish
+406,old wife E.armatus (hap1 2024)[IGV],Enoplosus armatus,GCF_043641665.1_fEnoArm2.hap1,SAMN40589647,PRJNA1090822,10/30/2024,fish
+407,olive python (hap1 2023)[IGV],Liasis olivaceus,GCA_030867105.1_rLiaOli1.hap1,SAMN32739907,PRJNA923812,8/24/2023,reptiles
+408,orange-tipped seq squirt (primary hap 2023)[IGV],Corella eumyota,GCA_963082875.1_kaCorEumy4.1,SAMEA7536466,PRJEB64846,8/9/2023,otherChordates
+409,orbiculate cardinalfish (2019)[IGV],Sphaeramia orbicularis,GCF_902148855.1_fSphaOr1.1,SAMEA4966328,PRJEB33177,7/3/2019,fish
+410,Osbeck's grenadier anchovy (Shantou hap2 2025)[IGV],Coilia mystus,GCA_048544225.1_fCoiMys1.hap2,SAMN46980313,PRJNA1229000,3/11/2025,fish
+411,Pacific ridley (hap1 2025)[IGV],Lepidochelys olivacea,GCA_965140295.1_rLepOli2.hap1,SAMN46283035,PRJNA1211705,2/13/2025,reptiles
+412,painted frog (primary hap 2022)[IGV],Discoglossus pictus,GCA_027410445.1_aDisPic1.pri,SAMN32227109,PRJNA912129,12/28/2022,amphibians
+413,pale spear-nosed bat (MPI-MPIP v3 mPhyDis1 primary hap 2020)[IGV],Phyllostomus discolor,GCF_004126475.2_mPhyDis1.pri.v3,SAMN09948786,PRJNA489141,5/12/2020,mammals
+414,Pallas's mastiff bat[IGV],Molossus molossus,GCF_014108415.1_mMolMol1.p,SAMN14734448,PRJNA628574,8/7/2020,mammals
+415,pallid bat (TK200870 primary hap 2023)[IGV],Antrozous pallidus,GCA_027563665.1_DD_ASM_mAP_20210503,SAMN30225125,PRJNA868156,1/9/2023,mammals
+416,palmate newt (primary hap 2024)[IGV],Lissotriton helveticus,GCA_964261635.1_aLisHel1.1,SAMEA110240860,PRJEB79500,10/17/2024,amphibians
+417,Papuan ground boa (hap2 2024 refseq)[IGV],Candoia aspera,GCF_035149785.1_rCanAsp1.hap2,SAMN37159891,PRJNA1009782,1/18/2024,reptiles
+418,parallel lanternfish (primary hap 2024)[IGV],Protomyctophum parallelum,GCA_964188405.1_fProPar1.1,SAMEA12815440,PRJEB76807,6/21/2024,fish
+419,particolored bat (primary hap 2024)[IGV],Vespertilio murinus,GCA_963924515.1_mVesMur1.1,SAMEA112247422,PRJEB72086,1/29/2024,mammals
+420,pejerrey (fOdoBon6 haplotype 1 2023)[IGV],Odontesthes bonariensis,GCA_027942865.1_fOdoBon6.hap1,SAMN31802211,PRJNA916695,1/24/2023,fish
+421,pejerrey (fOdoBon6 haplotype 2 2023)[IGV],Odontesthes bonariensis,GCA_027942885.1_fOdoBon6.hap2,SAMN31802211,PRJNA916696,1/20/2023,fish
+422,peladilla (primary hap 2021)[IGV],Aplochiton taeniatus,GCA_017639675.1_fAplTae1.pri,SAMN12623621,PRJNA561971,3/30/2021,fish
+423,pencil smelt N.antarctica (primary hap 2024)[IGV],Nansenia antarctica,GCA_963989245.1_fNanAnt1.1,SAMEA8748805,PRJEB73742,3/11/2024,fish
+424,peregrine falcon (bFalPer1 primary hap 2022 refseq)[IGV],Falco peregrinus,GCF_023634155.1_bFalPer1.pri,SAMN28688290,PRJNA842834,6/2/2022,birds
+425,Peter's clawed frog (aXenPet1 2024)[IGV],Xenopus petersii,GCA_038501925.1_aXenPet1.paternal.cur,SAMN39187339,PRJNA1058702,4/29/2024,amphibians
+426,Philippine flying lemur (primary hap 2022 refseq)[IGV],Cynocephalus volans,GCF_027409185.1_mCynVol1.pri,SAMN32206947,PRJNA911844,12/28/2022,mammals
+427,picturesque dragonet (SynPic1 hap2 2024)[IGV],Synchiropus picturatus,GCA_044231675.1_ASM4423167v1,SAMN43082350,PRJNA1148403,11/4/2024,fish
+428,pig (Bamei 2023)[IGV],Sus scrofa,GCA_030704935.1_ASM3070493v1,SAMN29182547,PRJNA850464,8/10/2023,mammals
+429,pig (Wuzhishan WZS1 2025)[IGV],Sus scrofa,GCA_048338725.1_T2T_pig1.0,SAMN42780387,PRJNA1139427,3/5/2025,mammals
+430,pig-tailed macaque (mMacNem1hap1 2024 refseq)[IGV],Macaca nemestrina,GCF_043159975.1_mMacNem.hap1,SAMN41827875,PRJNA1123828,10/15/2024,mammals
+431,pinecone soldierfish (2019)[IGV],Myripristis murdjan,GCF_902150065.1_fMyrMur1.1,SAMEA4872133,PRJEB33188,7/3/2019,fish
+432,pink pigeon (primary hap 2023)[IGV],Nesoenas mayeri,GCA_963082525.1_bNesMay2.1,SAMEA12922160,PRJEB64783,8/9/2023,birds
+433,pink sea squirt (2022)[IGV],Ascidia mentula,GCA_947561715.1_kaAscMent1.1,SAMEA8724667,PRJEB58134,12/11/2022,otherChordates
+434,pink-footed goose (primary hap 2024)[IGV],Anser brachyrhynchus,GCA_964034855.1_bAnsBra1.1,SAMEA112468040,PRJEB75305,4/27/2024,birds
+435,pitted-shelled turtle (YL-2023 2023)[IGV],Carettochelys insculpta,GCA_033958435.1_ASM3395843v1,SAMN38222597,PRJNA1037723,11/27/2023,reptiles
+436,plains spadefoot toad (primary hap 2022)[IGV],Spea bombifrons,GCF_027358695.1_aSpeBom1.2.pri,SAMN28408467,PRJNA838345,12/27/2022,amphibians
+437,platypus (Pmale09 v4 2020)[IGV],Ornithorhynchus anatinus,GCF_004115215.2_mOrnAna1.pri.v4,SAMN08537700,PRJNA489114,11/6/2020,mammals
+438,plumbeous ibis (primary hap 2021)[IGV],Theristicus caerulescens,GCA_020745775.1_bTheCae1.pri.cur,SAMN22550094,PRJNA774297,11/5/2021,birds
+439,pollack (primary hap 2023)[IGV],Pollachius pollachius,GCA_949987615.1_fPolPol2.1,SAMEA111562038,PRJEB61573,5/3/2023,fish
+440,pool frog (hap1 2025)[IGV],Pelophylax lessonae,GCA_965119305.1_aPelLes1.hap1.1,SAMEA112468029,PRJEB85310,2/11/2025,amphibians
+441,prehistoric monster fish (2019 refseq)[IGV],Thalassophryne amazonica,GCF_902500255.1_fThaAma1.1,SAMEA104129913,PRJEB34606,9/30/2019,fish
+442,proboscis bat (hap1 2024)[IGV],Rhynchonycteris naso,GCA_037038545.1_mRhyNas2.hap1,SAMN39947078,PRJNA1076651,3/6/2024,mammals
+443,Puerto Rican coqui (hap1 2024 refseq)[IGV],Eleutherodactylus coqui,GCF_035609145.1_aEleCoq1.hap1,SAMN39150572,PRJNA1057919,1/12/2024,amphibians
+444,pygmy chimpanzee (v2 primary hap 2024 refseq)[IGV],Pan paniscus,GCF_029289425.2_NHGRI_mPanPan1-v2.0_pri,SAMN13935689,PRJNA942951,1/8/2024,primates
+445,pygmy sperm whale (haplotype 1 2022 refseq)[IGV],Kogia breviceps,GCF_026419965.1_mKogBre1_haplotype_1,SAMN31719513,PRJNA901930,11/27/2022,mammals
+446,rabbit (primary hap 2024 refseq)[IGV],Oryctolagus cuniculus,GCF_964237555.1_mOryCun1.1,SAMEA112468037,PRJEB79209,8/31/2024,mammals
+447,rainbow smelt (fOsmMor3 primary hap 2024)[IGV],Osmerus mordax,GCA_038355195.1_fOsmMor3.pri,SAMN40867348,PRJNA1098708,4/17/2024,fish
+448,Rankin cod (hap1 2025)[IGV],Epinephelus rankini,GCA_048129235.1_fEpiMut1.hap1.cur.20240206,SAMN41769322,PRJNA1121337,2/28/2025,fish
+449,razorbill (2006_11_07_Graehlm_vinge_78 2019)[IGV],Alca torda,GCA_008658365.1_bAlcTor1_primary,SAMN12292087,PRJNA554520,10/10/2019,birds
+450,red deer (2021)[IGV],Cervus elaphus,GCF_910594005.1_mCerEla1.1,SAMEA7523520,PRJEB45838,7/7/2021,mammals
+451,red fox (hap1 2024)[IGV],Vulpes vulpes,GCA_964106825.2_mVulVul1.hap1.2,SAMEA113398840,PRJEB75990,6/27/2024,mammals
+452,red-bellied piranha (primary hap 2020)[IGV],Pygocentrus nattereri,GCF_015220715.1_fPygNat1.pri,SAMN12623623,PRJNA561975,11/3/2020,fish
+453,red-billed tropicbird (maternal hap 2024)[IGV],Phaethon aethereus,GCA_964289735.1_bPhaAeh10.maternal.1,SAMEA8228673,PRJEB81454,10/28/2024,birds
+454,red-crested pochard (primary hap 2024)[IGV],Netta rufina,GCA_964035555.1_bNetRuf1.1,SAMEA112468124,PRJEB75341,4/29/2024,birds
+455,red-crested turaco (primary hap 2019)[IGV],Tauraco erythrolophus,GCA_009769465.1_bTauEry1.pri,SAMN12621036,PRJNA561947,12/19/2019,birds
+456,red-fronted tinkerbird (primary hap 2020 refseq)[IGV],Pogoniulus pusillus,GCF_015220805.1_bPogPus1.pri,SAMN15098508,PRJNA637953,11/3/2020,birds
+457,red-legged seriema (primary hap 2019)[IGV],Cariama cristata,GCA_009819825.1_bCarCri1.pri,SAMN12614807,PRJNA561892,12/31/2019,birds
+458,red-throated loon (hap2 2023 refseq)[IGV],Gavia stellata,GCF_030936135.1_bGavSte3.hap2,SAMN37096312,PRJNA1008847,8/30/2023,birds
+459,red-winged blackbird (BioBank_ID:100140 2023)[IGV],Agelaius phoeniceus,GCF_020745825.1_Agelaius_phoeniceus_1.1,SAMN19590559,PRJNA735624,3/15/2023,birds
+460,reedfish (2021)[IGV],Erpetoichthys calabaricus,GCF_900747795.2_fErpCal1.3,SAMEA104026374,PRJEB31579,7/7/2021,fish
+461,Reeves' muntjac (alternate hap 2024)[IGV],Muntiacus reevesi,GCA_963930665.1_mMunRee1.1_alternate_haplotype,SAMEA110690972,PRJEB72163,1/31/2024,mammals
+462,Reeves' muntjac (primary hap 2024)[IGV],Muntiacus reevesi,GCF_963930625.1_mMunRee1.1,SAMEA110690972,PRJEB72164,1/31/2024,mammals
+463,Rice's whale (hap2 2023 refseq)[IGV],Balaenoptera ricei,GCF_028023285.1_mBalRic1.hap2,SAMN32629060,PRJNA921698,1/30/2023,mammals
+464,rifleman (primary hap 2021)[IGV],Acanthisitta chloris,GCA_016904835.1_bAcaChl1.pri,SAMN16442762,PRJNA561954,2/17/2021,birds
+465,Riggenbach's reed frog (aHypRig1 primary hap 2024)[IGV],Hyperolius riggenbachi,GCF_040937935.1_aHypRig1.pri,SAMN42123895,PRJNA1129093,7/30/2024,amphibians
+466,ring-tailed lemur (primary hap 2021)[IGV],Lemur catta,GCF_020740605.2_mLemCat1.pri,SAMN12621102,PRJNA561949,11/4/2021,primates
+467,Risso's dolphin (hap1.1 2024)[IGV],Grampus griseus,GCA_964374135.1_mGraGri1.hap1.1,SAMEA111380541,PRJEB82944,11/29/2024,mammals
+468,river trout (v2 2021)[IGV],Salmo trutta,GCA_901001165.2_fSalTru1.2,SAMEA994732,PRJEB32115,4/24/2021,fish
+469,roach minnow (primary hap 2023)[IGV],Rutilus rutilus,GCA_951802725.1_fRutRut2.1,SAMEA11296543,PRJEB62672,5/30/2023,fish
+470,rock gunnel (primary hap 2021)[IGV],Pholis gunnellus,GCA_910591455.2_fPhoGun1.2,SAMEA7522838,PRJEB45449,11/18/2021,fish
+471,rock pigeon (v2 racing homer 2024 refseq)[IGV],Columba livia,GCF_036013475.1_bColLiv1.pat.W.v2,SAMN38891892,PRJNA1054131,4/8/2024,birds
+472,rock ptarmigan (primary hap 2022 refseq)[IGV],Lagopus muta,GCF_023343835.1_bLagMut1_primary,SAMN25144835,PRJNA836583,5/12/2022,birds
+473,rouch bullseye (RE-2024b hap1 2024 refseq)[IGV],Pempheris klunzingeri,GCF_042242105.1_fPemKlu1.hap1,SAMN40589649,PRJNA1090818,9/25/2024,fish
+474,royal ground snake (hap1 2023 refseq)[IGV],Erythrolamprus reginae,GCF_031021105.1_rEryReg1.hap1,SAMN32631248,PRJNA921730,8/31/2023,reptiles
+475,rudd (fScaEry2.hap1.1 2024)[IGV],Scardinius erythrophthalmus,GCA_964197995.1_fScaEry2.hap1.1,SAMEA11296541,PRJEB77366,7/10/2024,fish
+476,rufous frog (hap2 2023)[IGV],Leptodactylus fuscus,GCA_031893055.1_aLepFus1.hap2,SAMN37055805,PRJNA1007264,9/26/2023,amphibians
+477,saddleback dolphin (v2 primary hap 2024 refseq)[IGV],Delphinus delphis,GCF_949987515.2_mDelDel1.2,SAMEA111380534,PRJEB61571,9/7/2024,mammals
+478,Saker falcon (primary hap 2022 refseq)[IGV],Falco cherrug,GCF_023634085.1_bFalChe1.pri,SAMN28688204,PRJNA842831,6/2/2022,birds
+479,salamanderfish (hap1 2025)[IGV],Lepidogalaxias salamandroides,GCA_049190665.1_fLepSal2.hap1,SAMN47481373,PRJNA1238816,3/31/2025,fish
+480,saltmarsh sparrow (bAmmCau1 primary hap 2023 refseq)[IGV],Ammospiza caudacuta,GCF_027887145.1_bAmmCau1.pri,SAMN28421630,PRJNA839452,1/18/2023,birds
+481,San Diegan legless lizard (HBS135921 primary hap 2023)[IGV],Anniella stebbinsi,GCA_029215775.1_rAnnSte1.0.hap1,SAMN33386066,PRJNA938519,3/14/2023,reptiles
+482,San Diegan tiger whiptail (v1.1 HBS 135688 primary hap 2025)[IGV],Aspidoscelis tigris stejnegeri,GCA_023333525.2_rAspTig1.1.pri,SAMN25872408,PRJNA810478,3/5/2025,reptiles
+483,San Diego alligator lizard (v1.1 HBS135686 primary hap 2024 refseq)[IGV],Elgaria multicarinata webbii,GCF_023053635.1_rElgMul1.1.pri,SAMN25872353,PRJNA810483,1/4/2024,reptiles
+484,sand lizard (primary hap 2019)[IGV],Lacerta agilis,GCF_009819535.1_rLacAgi1.pri,SAMN12629509,PRJNA562018,12/31/2019,reptiles
+485,sardine (primary hap 2023 refseq)[IGV],Sardina pilchardus,GCF_963854185.1_fSarPil1.1,SAMEA111562172,PRJEB71085,12/14/2023,fish
+486,Sardinian treefrog (hap1 2023 refseq)[IGV],Hyla sarda,GCF_029499605.1_aHylSar1.hap1,SAMN32629340,PRJNA921707,4/7/2023,amphibians
+487,Savannah sparrow (primary hap 2023)[IGV],Passerculus sandwichensis,GCA_031885435.1_bPasSan2.pri,SAMN35784765,PRJNA1006784,9/25/2023,birds
+488,Schreibers' long-fingered bat (v2 hap1 2025)[IGV],Miniopterus schreibersii,GCA_964146895.2_mMinSch1.hap1.2,SAMEA113980738,PRJEB76208,4/5/2025,mammals
+489,sea lamprey (Great Lakes invasive population PM22_M1 primary hap 2025)[IGV],Petromyzon marinus,GCA_048934315.1_UKy_Petmar_22M1.pri1.0,SAMN46926778,PRJNA1226267,3/25/2025,otherChordates
+490,sea stickleback (SK-2024b hap1 2025)[IGV],Spinachia spinachia,GCA_048126635.1_SpiSpi1_v1.hap1,SAMN36735485,PRJNA1146010,2/27/2025,fish
+491,seaside sparrow (bAmmMar1 primary hap 2024)[IGV],Ammospiza maritima maritima,GCA_036010785.1_bAmmMar1.pri,SAMN39181024,PRJNA1060856,1/24/2024,birds
+492,sei whale (hap1.1 2025)[IGV],Balaenoptera borealis,GCA_965194805.1_mBalBor1.hap1.1,SAMEA114493134,PRJEB86465,3/10/2025,mammals
+493,shanny (primary hap 2023)[IGV],Lipophrys pholis,GCA_963383615.1_fLipPho2.1,SAMEA7522844,PRJEB65340,8/26/2023,fish
+494,sharpnose sevengill shark (hap1 2024 refseq)[IGV],Heptranchias perlo,GCA_035084215.1_sHepPer1.hap1,SAMN38891902,PRJNA1054128,1/5/2024,sharks
+495,sharptooth jobfish (hap1 2024)[IGV],Pristipomoides typus,GCA_045363895.1_fPriTyp1.hap1,SAMN40589651,PRJNA1090816,11/26/2024,fish
+496,sheep (hu hu3095 2024)[IGV],Ovis aries,GCA_040805955.1_T2T-sheep1.0,SAMN38029123,PRJNA1033229,7/22/2024,mammals
+497,siamang (v2.1 Jambi primary hap 2024 refseq)[IGV],Symphalangus syndactylus,GCF_028878055.3_NHGRI_mSymSyn1-v2.1_pri,SAMN30216103,PRJNA916729,1/5/2024,primates
+498,Siamese fighting fish (v4 primary hap 2023)[IGV],Betta splendens,GCF_900634795.4_fBetSpl5.4,SAMEA104381735,PRJEB30365,3/10/2023,fish
+499,silver spinyfin (hap1 2025)[IGV],Diretmus argenteus,GCA_048569125.1_fDirArg3.hap1,SAMN47248252,PRJNA1233369,3/13/2025,fish
+500,silver-eye (hap1.1 2025)[IGV],Zosterops lateralis,GCA_965231275.1_bZosLat1.hap1.1,SAMEA112953925,PRJEB87635,3/28/2025,birds
+501,Skyros wall lizard (v2 hap1 2024)[IGV],Podarcis gaigeae,GCA_964106915.2_rPodGai1.hap1.2,SAMEA114217796,PRJEB76108,9/17/2024,reptiles
+502,slow loris (primary hap 2022)[IGV],Nycticebus coucang,GCF_027406575.1_mNycCou1.pri,SAMN28408555,PRJNA838348,12/28/2022,primates
+503,smaller spotted catshark (v1.2 primary hap 2021 genbank)[IGV],Scyliorhinus canicula,GCA_902713615.2_sScyCan1.2,SAMEA994730,PRJEB35945,1/28/2021,sharks
+504,smalleye Pacific opah (hap2 2023 refseq)[IGV],Lampris incognitus,GCF_029633865.1_fLamInc1.hap2,SAMN34060140,PRJNA951788,4/13/2023,fish
+505,smalltooth sawfish (v2.1 primary hap 2019 refseq)[IGV],Pristis pectinata,GCF_009764475.1_sPriPec2.1.pri,SAMN12629505,PRJNA562009,12/19/2019,sharks
+506,snake N.helvetica (rNatHel1.hap1.1 2024)[IGV],Natrix helvetica,GCA_964273705.1_rNatHel1.hap1.1,SAMEA114598156,PRJEB80796,10/5/2024,reptiles
+507,song sparrow (primary hap 2024 refseq)[IGV],Melospiza melodia melodia,GCF_035770615.1_bMelMel2.pri,SAMN35847297,PRJNA1006794,1/24/2024,birds
+508,soprano pipistrelle (primary hap 2023)[IGV],Pipistrellus pygmaeus,GCA_949987585.1_mPipPyg2.1,SAMEA9921456,PRJEB61581,5/1/2023,mammals
+509,South Island takahe (primary hap 2021)[IGV],Porphyrio hochstetteri,GCA_020800305.1_bPorHoc1.mat.Z.cur,SAMN22550412,PRJNA774331,11/8/2021,birds
+510,southern bluefin tuna (primary hap 2021 refseq)[IGV],Thunnus maccoyii,GCF_910596095.1_fThuMac1.1,SAMEA8654747,PRJEB46021,7/7/2021,fish
+511,Southern dwarf chameleon (Gauteng JTBG20232 2024)[IGV],Bradypodion ventrale,GCA_035047345.1_BraVen1.1,SAMN35825190,PRJNA986319,1/3/2024,reptiles
+512,southern grasshopper mouse (2020)[IGV],Onychomys torridus,GCF_903995425.1_mOncTor1.1,SAMEA104026389,PRJEB39770,8/21/2020,mammals
+513,southern tamandua (mTamTet1 primary hap 2022)[IGV],Tamandua tetradactyla,GCA_023851605.1_mTamTet1.pri,SAMN12612337,PRJNA561939,6/22/2022,mammals
+514,southern two-toed sloth (mChoDid1 primary hap 2020)[IGV],Choloepus didactylus,GCF_015220235.1_mChoDid1.pri,SAMN12612024,PRJNA561937,11/3/2020,mammals
+515,Sowerby's beaked whale (hap1 2024)[IGV],Mesoplodon bidens,GCA_964165515.1_mMesBid2.hap1.1,SAMEA112165298,PRJEB76218,6/6/2024,mammals
+516,spangled emperor (hap1 2024)[IGV],Lethrinus nebulosus,GCA_045362495.1_fLetNeb1.hap1,SAMN40589648,PRJNA1090814,11/26/2024,fish
+517,speckled mousebird (hap1 2023 refseq)[IGV],Colius striatus,GCF_028858725.1_bColStr4.1.hap1,SAMN33339572,PRJNA936149,2/24/2023,birds
+518,speckled wood butterfly (refseq 2021)[IGV],Pararge aegeria,GCF_905163445.1_ilParAegt1.1,SAMEA7532732,PRJEB42039,1/28/2021,insects
+519,spotted gar (fLepOcu1hap2 2024)[IGV],Lepisosteus oculatus,GCF_040954835.1_fLepOcu1.hap2,SAMN41155427,PRJNA1106999,8/1/2024,fish
+520,spotted ratfish (hap2 2024)[IGV],Hydrolagus colliei,GCA_035084275.1_sHydCol1.hap2,SAMN39156054,PRJNA1058005,1/5/2024,sharks
+521,spotted sea bass (ZS-2023 2023)[IGV],Lateolabrax maculatus,GCA_031216445.1_YSFRI_Lmacu_1.1,SAMN36708487,PRJNA998622,9/7/2023,fish
+522,spotted-tailed quoll (Chaos hap1 2025)[IGV],Dasyurus maculatus,GCA_048593285.1_ASM4859328v1,SAMN47326980,PRJNA1235415,3/17/2025,mammals
+523,starry smooth-hound (sMusAst1.hap1.1 2024)[IGV],Mustelus asterias,GCA_964213995.1_sMusAst1.hap1.1,SAMEA114298637,PRJEB78883,8/22/2024,sharks
+524,sterlet (maternal hap 2022 refseq)[IGV],Acipenser ruthenus,GCF_902713425.1_fAciRut3.2_maternal_haplotype,SAMEA5572864,PRJEB35912,2/2/2022,fish
+525,Stoliczka's trident bat (China 2021113_DDA primary hap 2024)[IGV],Aselliscus stoliczkanus,GCA_043727835.1_ASM4372783v1,SAMN33370315,PRJNA936806,10/24/2024,mammals
+526,stone loach (primary hap 2022)[IGV],Barbatula barbatula,GCA_947034865.1_fBarBar1.1,SAMEA11296540,PRJEB56420,10/7/2022,fish
+527,striped catfish (primary hap 2022 refseq)[IGV],Pangasianodon hypophthalmus,GCF_027358585.1_fPanHyp1.pri,SAMN32348883,PRJNA914796,12/28/2022,fish
+528,striped dolphin (primary hap 2023)[IGV],Stenella coeruleoalba,GCA_951394435.1_mSteCoe1.1,SAMEA111380539,PRJEB62076,6/16/2023,mammals
+529,Sumatran orangutan (v2 AG06213 primary hap 2024 refseq)[IGV],Pongo abelii,GCF_028885655.2_NHGRI_mPonAbe1-v2.0_pri,SAMN10521808,PRJNA916743,1/5/2024,primates
+530,Suruca trogon (primary hap 2021)[IGV],Trogon surrucura,GCA_020746105.1_bTroSur1.pri.cur,SAMN22550082,PRJNA774295,11/5/2021,birds
+531,Suwannee snapping turtle (hap2 2023)[IGV],Macrochelys suwanniensis,GCA_033349115.1_rMacSuw1.hap2,SAMN37052244,PRJNA1006849,11/6/2023,reptiles
+532,Swainson's thrush (v2 primary hap 2020)[IGV],Catharus ustulatus,GCF_009819885.2_bCatUst1.pri.v2,SAMN12618602,PRJNA561933,12/22/2020,birds
+533,swamp sparrow (bMelGeo1 primary hap 2023 refseq)[IGV],Melospiza georgiana,GCF_028018845.1_bMelGeo1.pri,SAMN22787412,PRJNA915609,1/31/2023,birds
+534,Swan (goose HZ-2024a 2024)[IGV],Anser cygnoides,GCF_040182565.1_Taihu_goose_T2T_genome,SAMN41386743,PRJNA1111257,6/14/2024,birds
+535,swift parrot (hap1 2024)[IGV],Lathamus discolor,GCF_037157495.1_bLatDis1.hap1,SAMN40289871,PRJNA1085017,3/15/2024,birds
+536,tailed frog (A.truei hap1 2024)[IGV],Ascaphus truei,GCA_040206685.1_aAscTru1.hap1,SAMN41155128,PRJNA1106995,6/17/2024,amphibians
+537,tammar wallaby (v2 primary hap 2023 refseq)[IGV],Notamacropus eugenii,GCF_028372415.1_mMacEug1.pri_v2,SAMN28408687,PRJNA838350,2/6/2023,mammals
+538,Tasmanian devil (McLovin hap1 2025)[IGV],Sarcophilus harrisii,GCA_048593225.1_ASM4859322v1,SAMN47327921,PRJNA1235421,3/17/2025,mammals
+539,Tasmanian devil (primary hap 2019)[IGV],Sarcophilus harrisii,GCF_902635505.1_mSarHar1.11,SAMEA6099886,PRJEB35073,11/7/2019,mammals
+540,tawny frogmouth (bPodStr1 primary hap 2023)[IGV],Podargus strigoides,GCA_028020825.1_bPodStr1.pri,SAMN31801959,PRJNA912327,1/31/2023,birds
+541,tawny owl (hap1 2023)[IGV],Strix aluco,GCA_031877795.1_bStrAlu1.hap1,SAMN37055808,PRJNA1007267,9/25/2023,birds
+542,thickback sole (primary hap 2023)[IGV],Microchirus variegatus,GCA_963457635.1_fMicVar1.1,SAMEA12219470,PRJEB66144,9/20/2023,fish
+543,thicklip grey mullet (primary hap 2023)[IGV],Chelon labrosus,GCA_963514085.1_fCheLab1.1,SAMEA111562027,PRJEB66430,9/29/2023,fish
+544,thorny skate (v1.1 primary hap CabotCenter1 2020)[IGV],Amblyraja radiata,GCF_010909765.2_sAmbRad1.1.pri,SAMN09948523,PRJNA591369,2/21/2020,sharks
+545,three-spined stickleback (hap1 2024)[IGV],Gasterosteus aculeatus,GCA_964276395.1_fGasAcu3.hap1.1,SAMEA11296546,PRJEB81174,10/28/2024,fish
+546,tiny Cayenne caecilian (v2 2021)[IGV],Microcaecilia unicolor,GCA_901765095.2_aMicUni1.2,SAMEA104387962,PRJEB32737,4/24/2021,amphibians
+547,torafugu (fTakRub1.3 2021 genbank)[IGV],Takifugu rubripes,GCA_901000725.3_fTakRub1.3,SAMEA104384834,PRJEB31988,4/24/2021,fish
+548,tourmaline sunangel (hap1 2024 refseq)[IGV],Heliangelus exortis,GCF_036169615.1_bHelExo1.hap1,SAMN37253778,PRJNA1012326,1/26/2024,birds
+549,Townsend's big-eared bat (haplotype 1 of 2 COTO_CA2020_CCGP 2022)[IGV],Corynorhinus townsendii,GCA_026230055.1_mCorTow1.0.hap1,SAMN31536067,PRJNA896196,11/18/2022,mammals
+550,Townsend's big-eared bat (haplotype 2 of 2 COTO_CA2020_CCGP 2022)[IGV],Corynorhinus townsendii,GCA_026230045.1_mCorTow1.0.hap2,SAMN31536067,PRJNA896195,11/18/2022,mammals
+551,trahira (v1 hap2 2023)[IGV],Hoplias malabaricus,GCA_029633875.1_fHopMal1.hap2,SAMN32740525,PRJNA923843,4/13/2023,fish
+552,trahira (v2 hap1 2024 genbank)[IGV],Hoplias malabaricus,GCA_029633855.2_fHopMal1.hap1,SAMN32740525,PRJNA923842,6/25/2024,fish
+553,trefoil horseshoe bat (Malaysia primary hap 2024)[IGV],Rhinolophus trifoliatus,GCA_043728145.1_ASM4372814v1,SAMN33421007,PRJNA937897,10/24/2024,mammals
+554,True's beaked whale (hap1.1 2024)[IGV],Mesoplodon mirus,GCA_964341445.1_mMesMir1.hap1.1,SAMEA115358965,PRJEB82817,11/28/2024,mammals
+555,trumpetfish (SK-2024c 2025)[IGV],Aulostomus maculatus,GCA_048301465.1_ASM4830146v1,SAMN43082348,PRJNA1148177,3/3/2025,fish
+556,tufted duck (2019)[IGV],Aythya fuligula,GCF_009819795.1_bAytFul2.pri,SAMN12621346,PRJNA561952,12/31/2019,birds
+557,tundra swan (primary hap 2025)[IGV],Cygnus columbianus,GCA_965151615.1_bCygCol1.1,SAMEA112468031,PRJEB85807,2/15/2025,birds
+558,Tungara frog (aEngPut4 maternal hap 2024 refseq)[IGV],Engystomops pustulosus,GCF_040894005.1_aEngPut4.maternal,SAMN42463661,PRJNA1135147,7/30/2024,amphibians
+559,tunicate A.aspersa (primary hap 2024)[IGV],Ascidiella aspersa,GCA_963924565.1_kaAscAspe10.1,SAMEA110449820,PRJEB72075,1/29/2024,otherChordates
+560,tunicate A.turbinatum (primary hap 2021)[IGV],Aplidium turbinatum,GCA_918807975.1_kaAplTurb1.1,SAMEA7536566,PRJEB48675,11/19/2021,otherChordates
+561,tunicate S.clava (kaStyClav1.hap1.1 2024)[IGV],Styela clava,GCA_964204865.1_kaStyClav1.hap1.1,SAMEA7536473,PRJEB78414,7/27/2024,otherChordates
+562,tunicate T.clinides (primary hap 2023)[IGV],Trididemnum clinides,GCA_963675345.1_kaTriClin1.1,SAMEA9873882,PRJEB69604,12/7/2023,otherChordates
+563,tunicate T.democratica (hap1.1 2025)[IGV],Thalia democratica,GCA_965202585.1_ktThaDemo2.hap1.1,SAMEA111439782,PRJEB86244,3/14/2025,otherChordates
+564,turbot (primary hap 2023)[IGV],Scophthalmus maximus,GCA_963854745.1_fScoMax1.1,SAMEA110450106,PRJEB70830,12/15/2023,fish
+565,two-lined caecilian (v1.2 2021 genbank)[IGV],Rhinatrema bivittatum,GCA_901001135.2_aRhiBiv1.2,SAMEA104387956,PRJEB32111,4/24/2021,amphibians
+566,Tyrrhenian wall lizard (hap1 2025)[IGV],Podarcis tiliguerta,GCA_965153285.1_rPodTil1.hap1.1,SAMEA114217799,PRJEB85968,2/26/2025,reptiles
+567,vaquita (mPhoSin1 2019)[IGV],Phocoena sinus,GCF_008692025.1_mPhoSin1.pri,SAMN12325353,PRJNA557831,9/26/2019,mammals
+568,village indigobird (merged hap OUT-0048 2022 refseq)[IGV],Vidua chalybeata,GCF_026979565.1_bVidCha1_merged_haplotype,SAMN12254000,PRJNA889055,12/21/2022,birds
+569,village indigobird (purged dups hap OUT-0048 2022)[IGV],Vidua chalybeata,GCA_026979555.1_bVidCha1_purged_dups_haplotype,SAMN12254000,PRJNA889056,12/16/2022,birds
+570,warty frogfish (primary hap 2020)[IGV],Antennarius maculatus,GCA_013358685.1_fAntMac1.pri,SAMN12623626,PRJNA561983,6/18/2020,fish
+571,warty newt (primary hap 2024)[IGV],Triturus cristatus,GCA_964204655.1_aTriCri1.1,SAMEA112468129,PRJEB78383,7/31/2024,amphibians
+572,West African lungfish (Aquariam Glaser DD20220218a primary hap 2024)[IGV],Protopterus annectens,GCA_040939525.1_ASM4093952v1,SAMN26533844,PRJNA813995,8/1/2024,fish
+573,western capercaillie (primary hap 2023)[IGV],Tetrao urogallus,GCA_951394365.1_bTetUro1.1,SAMEA9654429,PRJEB62070,6/15/2023,birds
+574,western European hedgehog (primary hap 2023 refseq)[IGV],Erinaceus europaeus,GCF_950295315.1_mEriEur2.1,SAMEA13207416,PRJEB61758,5/1/2023,mammals
+575,western lowland gorilla (v2.1 KB3781 2024 genbank)[IGV],Gorilla gorilla gorilla,GCA_029281585.3_NHGRI_mGorGor1-v2.1_pri,SAMN04003007,PRJNA942267,8/1/2024,primates
+576,western terrestrial garter snake (primary hap 2019)[IGV],Thamnophis elegans,GCF_009769535.1_rThaEle1.pri,SAMN12629499,PRJNA561996,12/23/2019,reptiles
+577,whiskered bat (hap1 2024)[IGV],Myotis mystacinus,GCA_964094495.2_mMyoMys1.hap1.1,SAMEA114250307,PRJEB76004,6/12/2024,mammals
+578,whiskered treeswift (primary hap 2021)[IGV],Hemiprocne comata,GCA_020745705.1_bHemCom1.pri.cur,SAMN22588383,PRJNA774831,11/5/2021,birds
+579,white leghorn X broiler chicken (v2 leghorn haplotype 2021)[IGV],Gallus gallus,GCF_016700215.2_bGalGal1.pat.whiteleghornlayer.GRCg7w,SAMN15960293,PRJNA660758,10/1/2021,birds
+580,white-beaked dolphin (primary hap 2023 refseq)[IGV],Lagenorhynchus albirostris,GCF_949774975.1_mLagAlb1.1,SAMEA111380537,PRJEB60994,4/8/2023,mammals
+581,white-crowned manakin (hap1 2024 refseq)[IGV],Pseudopipra pipra,GCF_036250125.1_bDixPip1.hap1,SAMN32739894,PRJNA1057371,1/31/2024,birds
+582,white-rumped munia (maternal hap 2024)[IGV],Lonchura striata,GCA_046129695.1_bLonStr1.mat,SAMN44779081,PRJNA1186962,12/18/2024,birds
+583,white-tailed eagle (primary hap 2022 refseq)[IGV],Haliaeetus albicilla,GCF_947461875.1_bHalAlb1.1,SAMEA12857288,PRJEB57865,12/6/2022,birds
+584,white-throated dipper (primary hap 2023 refseq)[IGV],Cinclus cinclus,GCF_963662255.1_bCinCin1.1,SAMEA9679959,PRJEB68422,12/11/2023,birds
+585,white-throated sparrow (hap1 2025)[IGV],Zonotrichia albicollis,GCA_047830755.1_bZonAlb1.hap1,SAMN46390924,PRJNA1214919,2/18/2025,birds
+586,white-toothed pygmy shrew (mSunEtr1 primary hap 2022)[IGV],Suncus etruscus,GCF_024139225.1_mSunEtr1.pri.cur,SAMN28420931,PRJNA838699,7/6/2022,mammals
+587,white-tufted-ear marmoset (240 primary hap 2025)[IGV],Callithrix jacchus,GCA_049354715.1_calJac240_pri,SAMN47004743,PRJNA1229130,4/8/2025,mammals
+588,white-tufted-ear marmoset (v1.2 2021 refseq)[IGV],Callithrix jacchus,GCF_011100555.1_mCalJa1.2.pat.X,SAMN12368443,PRJNA597600,4/28/2021,primates
+589,whooping crane (maternal hap 2023 refseq)[IGV],Grus americana,GCF_028858705.1_bGruAme1.mat,SAMN32775697,PRJNA924953,2/24/2023,birds
+590,Xingu scale-backed antbird (hap1 2024)[IGV],Willisornis vidua,GCA_045364795.1_bWilVid1_haplotype_1,SAMN44516465,PRJNA1180198,12/2/2024,birds
+591,yellow and blueback fusilier (OG672 2025)[IGV],Caesio teres,GCA_048129055.1_fCaeTer1.1_haplotype_1,SAMN41769331,PRJNA1121328,2/28/2025,fish
+592,yellow-bellied marmot (hap1 2025 refseq)[IGV],Marmota flaviventris,GCF_047511675.1_mMarFla1.hap1,SAMN45932315,PRJNA1201324,2/10/2025,mammals
+593,yellow-bellied toad (paternal hap 2024)[IGV],Bombina variegata,GCA_964205295.1_aBomVar4.paternal.1,SAMEA112651403,PRJEB76886,7/29/2024,amphibians
+594,yellow-crowned parrot (bAmaOch1hap1 2024)[IGV],Amazona ochrocephala,GCA_039720435.1_bAmaOch1.hap1,SAMN41018448,PRJNA1102367,5/24/2024,birds
+595,yellow-legged gull (primary hap 2024)[IGV],Larus michahellis,GCA_964199755.1_bLarMic1.1,SAMEA114211328,PRJEB77562,7/14/2024,birds
+596,yellow-spotted hyrax (mHetBru1 2023)[IGV],Heterohyrax brucei,GCA_028571685.1_mHetBru1.pri,SAMN33092455,PRJNA931597,2/10/2023,mammals
+597,yellow-throated sandgrouse (primary hap 2019)[IGV],Pterocles gutturalis,GCA_009769525.1_bPteGut1.pri,SAMN12623217,PRJNA561958,12/23/2019,birds
+598,yellowfin seabream (v.2019 primary hap 2020)[IGV],Acanthopagrus latus,GCF_904848185.1_fAcaLat1.1,SAMN16236878,PRJEB40700,10/12/2020,fish
+599,yellowfin tuna (primary hap 2021)[IGV],Thunnus albacares,GCF_914725855.1_fThuAlb1.1,SAMEA8654749,PRJEB47267,9/16/2021,fish
+600,Yong Hoi Sen's woolly horseshoe bat (Malaysia 20210929_DDd primary hap 2024)[IGV],Rhinolophus yonghoiseni,GCA_043880425.1_ASM4388042v1,SAMN33413875,PRJNA937641,10/28/2024,mammals
+601,zebra finch (bTaeGut7 maternal hap 2025)[IGV],Taeniopygia guttata,GCA_048771995.1_bTaeGut7.mat,SAMN47142318,PRJNA1229770,3/21/2025,birds
+602,zebra finch (v1.4 Blue55 female primary hap 2021 refseq)[IGV],Taeniopygia guttata,GCF_003957565.2_bTaeGut1.4.pri,SAMN02981239,PRJNA489098,5/4/2021,birds
+603,zebra shark (hap1 2023 refseq)[IGV],Stegostoma tigrinum,GCF_030684315.1_sSteTig4.hap1,SAMN35823397,PRJNA986595,8/8/2023,sharks
+604,zebrafish (WGS:CALUEM01 primary hap 2022)[IGV],Danio rerio,GCA_944039275.1_fDanRer4.1,SAMEA14088276,PRJEB53407,6/24/2022,fish
+605,zig-zag eel (v1.3 2021 genbank)[IGV],Mastacembelus armatus,GCA_900324485.3_fMasArm1.3,SAMEA104026378,PRJEB25769,4/24/2021,fish
+,,,,,,,
