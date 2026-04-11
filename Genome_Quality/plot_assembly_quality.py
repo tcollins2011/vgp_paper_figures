@@ -285,63 +285,72 @@ ax_a.legend(handles=legend_elements, loc="lower right", handletextpad=0.3,
 sns.despine(ax=ax_a)
 add_panel_label(ax_a, "a")
 
-# ---- Panel b: Violin — Scaffold N50 by class × read type ----
-plot_b_data = df[df["class"].isin(["birds", "mammals"])].copy()
-plot_b_data["Read_type_label"] = plot_b_data["Read_type"].map(
-    {"long_reads": "Long reads", "short_reads": "Short reads"}
-)
-
-# Build violin manually so we can set colors
+# ---- Panel b: Scaffold N50 by class × read type ----
+# There are only 2 bird and 4 mammal short-read assemblies — far too few
+# to estimate a violin. Design:
+#   • Violin + jittered strip for long reads (the bulk of data)
+#   • Individual diamond markers for short reads, plotted in a high-contrast
+#     dark charcoal so they stand out unambiguously against the violin body
 class_labels = ["birds", "mammals"]
-positions = {"birds": 1, "mammals": 2}
-read_offsets = {"Long reads": -0.22, "Short reads": 0.22}
-read_alphas  = {"Long reads": 1.0,   "Short reads": 0.45}
+positions_b  = {"birds": 1, "mammals": 2}
+SHORT_COLOR  = "#2d2d2d"   # near-black diamonds for short reads
+
+plot_b_data = df[df["class"].isin(class_labels)].copy()
 
 for cls in class_labels:
-    c = COLORS[cls]
-    for rt_label, offset in read_offsets.items():
-        sub = plot_b_data[
-            (plot_b_data["class"] == cls) &
-            (plot_b_data["Read_type_label"] == rt_label)
-        ]["N50 Scaffold"].dropna()
-        if len(sub) < 2:
-            continue
-        pos = positions[cls] + offset
-        vp = ax_b.violinplot(np.log10(sub), positions=[pos], widths=0.38,
-                             showmedians=True, showextrema=False)
-        for pc in vp["bodies"]:
-            pc.set_facecolor(c)
-            pc.set_alpha(read_alphas[rt_label])
-            pc.set_edgecolor("none")
-        vp["cmedians"].set_color("#222222")
-        vp["cmedians"].set_linewidth(0.75)
+    pos = positions_b[cls]
+    c   = COLORS[cls]
 
-        # Jittered strip
-        jitter = np.random.default_rng(42).uniform(-0.1, 0.1, size=len(sub))
-        ax_b.scatter(pos + jitter, np.log10(sub),
-                     color=c, alpha=0.5, s=2, linewidths=0, zorder=3)
+    long_vals  = plot_b_data[(plot_b_data["class"]==cls) &
+                              (plot_b_data["Read_type"]=="long_reads")]["N50 Scaffold"].dropna()
+    short_vals = plot_b_data[(plot_b_data["class"]==cls) &
+                              (plot_b_data["Read_type"]=="short_reads")]["N50 Scaffold"].dropna()
+
+    # Violin for long reads
+    vp = ax_b.violinplot(np.log10(long_vals), positions=[pos], widths=0.55,
+                         showmedians=True, showextrema=False)
+    for pc in vp["bodies"]:
+        pc.set_facecolor(c)
+        pc.set_alpha(0.75)
+        pc.set_edgecolor("none")
+    vp["cmedians"].set_color("#111111")
+    vp["cmedians"].set_linewidth(1.0)
+
+    # Jittered strip for long reads
+    rng = np.random.default_rng(42)
+    jitter = rng.uniform(-0.12, 0.12, size=len(long_vals))
+    ax_b.scatter(pos + jitter, np.log10(long_vals),
+                 color=c, alpha=0.45, s=2.5, linewidths=0, zorder=3)
+
+    # Short reads: large dark diamonds, clearly separate from the violin
+    if len(short_vals):
+        jitter_s = rng.uniform(-0.07, 0.07, size=len(short_vals))
+        ax_b.scatter(pos + jitter_s, np.log10(short_vals),
+                     marker="D", s=28, color=SHORT_COLOR,
+                     edgecolors="white", linewidths=0.5,
+                     zorder=6, clip_on=False)
 
 ax_b.set_xticks([1, 2])
 ax_b.set_xticklabels(["Birds", "Mammals"])
 ax_b.set_ylabel("Scaffold N50", labelpad=3)
 
-# Y axis: 1 Mb – 1 Gb — covers the real data range without wasted decades
-# One outlier (mammal at ~90 Kb) falls below; not annotated as it is a
-# known poor-quality assembly.
-ax_b.set_ylim(6, 9.1)          # in log10 units: 1 Mb to ~1.3 Gb
-log_ticks = [6, 7, 8, 9]
+# Y axis: 10 Mb – 1 Gb — puts the bulk of data (50–300 Mb) in the middle
+ax_b.set_ylim(7, 9.1)          # log10: 10 Mb to ~1.3 Gb
+log_ticks = [7, 8, 9]
 ax_b.set_yticks(log_ticks)
 ax_b.set_yticklabels([bp_formatter(10**t, None) for t in log_ticks])
 
-# Read type legend patches
-from matplotlib.patches import Patch
+from matplotlib.lines import Line2D as _L2D
+from matplotlib.patches import Patch as _Patch
 ax_b.legend(
     handles=[
-        Patch(facecolor="#888888", alpha=1.0,  label="Long reads"),
-        Patch(facecolor="#888888", alpha=0.45, label="Short reads"),
+        _Patch(facecolor="#888888", alpha=0.75, label="Long reads"),
+        _L2D([0], [0], marker="D", color="w", markerfacecolor=SHORT_COLOR,
+             markeredgecolor="white", markeredgewidth=0.5,
+             markersize=5, label="Short reads", linewidth=0),
     ],
     loc="upper left", handlelength=1, handletextpad=0.4,
-    labelspacing=0.2, borderpad=0.4,
+    labelspacing=0.25, borderpad=0.4,
 )
 sns.despine(ax=ax_b)
 add_panel_label(ax_b, "b")
@@ -361,10 +370,10 @@ for cls in CLASS_ORDER:
 
 ax_c.set_yscale("log")
 ax_c.set_xlim(0.5, 6.5)
-ax_c.set_ylim(A_LIM)
+ax_c.set_ylim(1e7, 7e8)    # 10 Mb – 700 Mb: puts 100 Mb at ~54 % height
 ax_c.set_xticks([1, 2, 3, 4, 5, 6])
 ax_c.xaxis.set_major_formatter(mticker.FuncFormatter(lambda x, _: f"{x:.0f} Gb"))
-c_yticks = [1e6, 1e7, 1e8]
+c_yticks = [1e7, 1e8]
 ax_c.set_yticks(c_yticks)
 ax_c.yaxis.set_major_formatter(mticker.FuncFormatter(bp_formatter))
 ax_c.yaxis.set_minor_locator(mticker.NullLocator())
